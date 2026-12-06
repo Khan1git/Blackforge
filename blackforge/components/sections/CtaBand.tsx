@@ -1,55 +1,52 @@
-import { Reveal } from "@/components/motion/Reveal";
+"use client";
+
+import { motion, useReducedMotion } from "motion/react";
 import { ButtonLink } from "@/components/ui/Button";
-import { Container } from "@/components/ui/Container";
 import { site } from "@/data/site";
-import { visuals } from "@/data/visuals";
+
+const ease = [0.22, 1, 0.36, 1] as const;
 
 export function CtaBand() {
+  const reduceMotion = useReducedMotion();
+
   return (
-    <section className="relative overflow-hidden border-t border-line bg-accent text-accent-contrast">
-      <img
-        src={visuals.cta}
-        alt=""
-        aria-hidden="true"
-        loading="lazy"
-        decoding="async"
-        className="pointer-events-none absolute inset-0 h-full w-full object-cover opacity-40"
-      />
-      <div
-        aria-hidden="true"
-        className="absolute inset-0 bg-accent/65"
-      />
-      <Container className="relative">
+    <section className="relative border-t border-line bg-inverse text-inverse-foreground">
+      <div className="shell relative">
         <div className="grid gap-10 py-20 md:py-28 lg:grid-cols-12 lg:items-end">
           <div className="lg:col-span-8">
-            <p className="label opacity-70">Next</p>
-            <Reveal>
-              <h2 className="display display-lg mt-5 max-w-[15ch]">
-                Have something that needs to work?
-              </h2>
-            </Reveal>
+            <p className="label text-inverse-foreground/55">Next</p>
+            <motion.h2
+              className="display display-lg mt-5 max-w-[15ch]"
+              initial={reduceMotion ? false : { opacity: 0, y: 16 }}
+              whileInView={{ opacity: 1, y: 0 }}
+              viewport={{ once: true, margin: "-12% 0px" }}
+              transition={{ duration: 0.55, ease }}
+            >
+              Have something that needs to work?
+            </motion.h2>
           </div>
           <div className="lg:col-span-4">
-            <Reveal delay={100}>
-              <p className="body-lg max-w-sm text-accent-contrast/75">
+            <motion.div
+              initial={reduceMotion ? false : { opacity: 0, y: 16 }}
+              whileInView={{ opacity: 1, y: 0 }}
+              viewport={{ once: true, margin: "-12% 0px" }}
+              transition={{ duration: 0.55, delay: 0.08, ease }}
+            >
+              <p className="body-lg max-w-sm text-inverse-foreground/70">
                 Tell us what you are trying to build. We will tell you how we
                 would approach it, what it would take, and whether we are the
                 right team.
               </p>
-              <ButtonLink
-                href="/contact"
-                variant="inverse"
-                className="mt-8"
-              >
+              <ButtonLink href="/contact" variant="inverse" className="mt-8">
                 Start a conversation
               </ButtonLink>
-              <p className="label mt-5 text-accent-contrast/65">
+              <p className="label mt-5 text-inverse-foreground/50">
                 Replies within {site.responseTime}
               </p>
-            </Reveal>
+            </motion.div>
           </div>
         </div>
-      </Container>
+      </div>
     </section>
   );
 }

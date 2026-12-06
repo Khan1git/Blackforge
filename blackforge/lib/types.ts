@@ -55,6 +55,8 @@ export interface Project {
   sector: string;
   location: string;
   image: string;
+  /** Optional product screenshots for the case study page. */
+  gallery?: string[];
   summary: string;
   challenge: string;
   approach: string;

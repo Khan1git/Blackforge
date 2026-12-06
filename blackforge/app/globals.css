@@ -13,58 +13,58 @@
   --color-inverse: var(--inverse);
   --color-inverse-foreground: var(--inverse-foreground);
 
-  --font-sans: var(--font-instrument-sans), ui-sans-serif, system-ui, sans-serif;
-  --font-display: var(--font-bricolage), ui-sans-serif, system-ui, sans-serif;
-  --font-mono: var(--font-space-mono), ui-monospace, "SFMono-Regular", monospace;
+  --font-sans: var(--font-ibm-plex-sans), ui-sans-serif, system-ui, sans-serif;
+  --font-display: var(--font-unbounded), ui-sans-serif, system-ui, sans-serif;
+  --font-mono: var(--font-ibm-plex-mono), ui-monospace, "SFMono-Regular", monospace;
 }
 
 /* Light theme ------------------------------------------------------------- */
 :root {
   color-scheme: light;
-  --background: #f5f6f8;
-  --surface: #eaecf0;
-  --surface-strong: #dee1e7;
-  --foreground: #0b1220;
-  --muted: #5a6475;
-  --line: #d1d5de;
-  --accent: #1e40af;
-  --accent-contrast: #f8fafc;
-  --highlight: #ea580c;
-  --inverse: #0b1220;
-  --inverse-foreground: #f5f6f8;
+  --background: #f4f4f2;
+  --surface: #eaeae6;
+  --surface-strong: #deded8;
+  --foreground: #0b0b0b;
+  --muted: #5c5c56;
+  --line: #cfcfc8;
+  --accent: #d94b00;
+  --accent-contrast: #fff7f2;
+  --highlight: #9a3412;
+  --inverse: #0b0b0b;
+  --inverse-foreground: #f4f4f2;
 }
 
 /* Dark theme -------------------------------------------------------------- */
 [data-theme="dark"] {
   color-scheme: dark;
-  --background: #070a10;
-  --surface: #10151f;
-  --surface-strong: #171d2a;
-  --foreground: #e8eaf0;
-  --muted: #94a0b4;
-  --line: #252b3a;
-  --accent: #60a5fa;
-  --accent-contrast: #070a10;
-  --highlight: #fb923c;
-  --inverse: #e8eaf0;
-  --inverse-foreground: #070a10;
+  --background: #0b0b0b;
+  --surface: #141414;
+  --surface-strong: #1c1c1c;
+  --foreground: #f2f2f0;
+  --muted: #9a9a93;
+  --line: #2a2a2a;
+  --accent: #ff6a1a;
+  --accent-contrast: #140800;
+  --highlight: #ff8a3d;
+  --inverse: #f2f2f0;
+  --inverse-foreground: #0b0b0b;
 }
 
 /* System preference before the theme script runs (or without JavaScript). */
 @media (prefers-color-scheme: dark) {
   :root:not([data-theme]) {
     color-scheme: dark;
-    --background: #070a10;
-    --surface: #10151f;
-    --surface-strong: #171d2a;
-    --foreground: #e8eaf0;
-    --muted: #94a0b4;
-    --line: #252b3a;
-    --accent: #60a5fa;
-    --accent-contrast: #070a10;
-    --highlight: #fb923c;
-    --inverse: #e8eaf0;
-    --inverse-foreground: #070a10;
+    --background: #0b0b0b;
+    --surface: #141414;
+    --surface-strong: #1c1c1c;
+    --foreground: #f2f2f0;
+    --muted: #9a9a93;
+    --line: #2a2a2a;
+    --accent: #ff6a1a;
+    --accent-contrast: #140800;
+    --highlight: #ff8a3d;
+    --inverse: #f2f2f0;
+    --inverse-foreground: #0b0b0b;
   }
 }
 
@@ -77,7 +77,7 @@
   body {
     background-color: var(--background);
     color: var(--foreground);
-    font-family: var(--font-instrument-sans), ui-sans-serif, system-ui, sans-serif;
+    font-family: var(--font-ibm-plex-sans), ui-sans-serif, system-ui, sans-serif;
     text-rendering: optimizeLegibility;
     -webkit-font-smoothing: antialiased;
   }
@@ -133,14 +133,14 @@
   .display,
   .title-lg,
   .title-md {
-    font-family: var(--font-bricolage), ui-sans-serif, system-ui, sans-serif;
-    font-weight: 600;
+    font-family: var(--font-unbounded), ui-sans-serif, system-ui, sans-serif;
+    font-weight: 700;
     font-style: normal;
   }
 
   .display {
     line-height: 0.88;
-    letter-spacing: -0.05em;
+    letter-spacing: -0.055em;
   }
 
   .display-hero {
@@ -160,7 +160,7 @@
   .display-md {
     font-size: clamp(2.2rem, 5vw, 4.2rem);
     line-height: 0.95;
-    letter-spacing: -0.04em;
+    letter-spacing: -0.045em;
   }
 
   .title-lg {
@@ -176,7 +176,7 @@
   }
 
   .label {
-    font-family: var(--font-space-mono), ui-monospace, "SFMono-Regular", monospace;
+    font-family: var(--font-ibm-plex-mono), ui-monospace, "SFMono-Regular", monospace;
     font-size: 0.6875rem;
     line-height: 1.5;
     letter-spacing: 0.08em;
@@ -201,7 +201,7 @@
     gap: 0.6rem;
     border: 1px solid transparent;
     padding-inline: 1.25rem;
-    font-family: var(--font-space-mono), ui-monospace, "SFMono-Regular", monospace;
+    font-family: var(--font-ibm-plex-mono), ui-monospace, "SFMono-Regular", monospace;
     font-size: 0.6875rem;
     letter-spacing: 0.08em;
     line-height: 1;
@@ -209,7 +209,9 @@
     transition:
       background-color 0.25s ease,
       border-color 0.25s ease,
-      color 0.25s ease;
+      color 0.25s ease,
+      transform 0.25s ease,
+      box-shadow 0.25s ease;
   }
 
   .btn-primary {
@@ -299,7 +301,7 @@
     background-color: var(--accent);
     color: var(--accent-contrast);
     padding: 0.75rem 1rem;
-    font-family: var(--font-space-mono), ui-monospace, monospace;
+    font-family: var(--font-ibm-plex-mono), ui-monospace, monospace;
     font-size: 0.6875rem;
     letter-spacing: 0.08em;
     text-transform: uppercase;
@@ -308,6 +310,10 @@
 
   .skip-link:focus {
     transform: translateY(0);
+  }
+
+  .agent-pulse {
+    animation: agent-pulse 2.2s ease-out infinite;
   }
 
   .logo-slot {
@@ -430,6 +436,21 @@
   }
 }
 
+@keyframes agent-pulse {
+  0% {
+    transform: scale(1);
+    opacity: 0.7;
+  }
+  70% {
+    transform: scale(2.1);
+    opacity: 0;
+  }
+  100% {
+    transform: scale(2.1);
+    opacity: 0;
+  }
+}
+
 /* Motion ------------------------------------------------------------------ */
 [data-reveal] {
   opacity: 0;
@@ -549,6 +570,53 @@
   }
 }
 
+/* Signal field ------------------------------------------------------------ */
+.signal-grid {
+  background-image:
+    linear-gradient(color-mix(in srgb, var(--line) 70%, transparent) 1px, transparent 1px),
+    linear-gradient(90deg, color-mix(in srgb, var(--line) 70%, transparent) 1px, transparent 1px);
+  background-size: 48px 48px;
+  mask-image: radial-gradient(ellipse at 70% 45%, black 10%, transparent 72%);
+  opacity: 0.55;
+}
+
+.signal-field {
+  transition: --sx 0.2s ease, --sy 0.2s ease;
+}
+
+.signal-pulse {
+  animation: signal-pulse 2.8s ease-in-out infinite;
+  transform-origin: center;
+  transform-box: fill-box;
+}
+
+.signal-ring {
+  animation: signal-ring 2.8s ease-out infinite;
+  transform-origin: center;
+  transform-box: fill-box;
+}
+
+@keyframes signal-pulse {
+  0%,
+  100% {
+    opacity: 0.35;
+  }
+  50% {
+    opacity: 0.85;
+  }
+}
+
+@keyframes signal-ring {
+  0% {
+    opacity: 0.9;
+    transform: scale(0.85);
+  }
+  100% {
+    opacity: 0;
+    transform: scale(1.55);
+  }
+}
+
 /* Chat -------------------------------------------------------------------- */
 .chat-typing-dot {
   animation: chat-typing 1.2s ease-in-out infinite;
@@ -592,7 +660,10 @@
   .page-enter,
   .project-card,
   .marquee-track,
-  .chat-typing-dot {
+  .chat-typing-dot,
+  .agent-pulse,
+  .signal-pulse,
+  .signal-ring {
     animation: none !important;
   }
 
