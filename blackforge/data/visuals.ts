@@ -19,4 +19,13 @@ export const projectImages = {
   crossBayNews: unsplash("photo-1449824913935-59a10b8d2000", 1600),
   barExamNews: unsplash("photo-1589391886645-d51941baf7fb", 1600),
   howardBeachNews: unsplash("photo-1519046904884-53103b34b206", 1600),
+  spainCitizenship2027: "/projects/spain-citizenship-2027/home.jpg",
 };
+
+export const spainCitizenshipGallery = [
+  "/projects/spain-citizenship-2027/home.jpg",
+  "/projects/spain-citizenship-2027/study.jpg",
+  "/projects/spain-citizenship-2027/practice.jpg",
+  "/projects/spain-citizenship-2027/progress.jpg",
+  "/projects/spain-citizenship-2027/settings.png",
+] as const;

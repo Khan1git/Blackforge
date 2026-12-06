@@ -1,5 +1,5 @@
 import type { Project } from "@/lib/types";
-import { projectImages } from "@/data/visuals";
+import { projectImages, spainCitizenshipGallery } from "@/data/visuals";
 
 export const projects: Project[] = [
   {
@@ -191,6 +191,45 @@ export const projects: Project[] = [
     ],
     featured: false,
     url: "https://www.howardbeach.news/",
+  },
+  {
+    slug: "spain-citizenship-2027",
+    index: "07",
+    title: "Spain citizenship 2027: offline CCSE study on your phone",
+    client: "Spain citizenship 2027",
+    year: "2026",
+    category: "mobile-apps",
+    categoryLabel: "Mobile apps",
+    sector: "Education",
+    location: "Spain / worldwide",
+    image: projectImages.spainCitizenship2027,
+    gallery: [...spainCitizenshipGallery],
+    summary:
+      "A free, offline-first Android app for CCSE citizenship exam prep — lessons, practice, mocks, and progress in Spanish and English.",
+    challenge:
+      "Candidates need structured study for the Spanish citizenship (CCSE) exam without accounts, subscriptions, or constant connectivity. The product had to feel calm and focused on a phone, stay honest about not being an official government tool, and ship as a free Play Store app.",
+    approach:
+      "We built an Expo / React Native app with local-only progress, bilingual UI (ES/EN), lessons, practice modes, timed mocks, glossary and flashcards, and optional daily reminders. Store listing assets, privacy policy, and release packaging were prepared for Google Play.",
+    result:
+      "Spain citizenship 2027 is production-ready for Android: guest study flow, offline content, and Play Store assets in place for public release.",
+    tools: [
+      "Expo",
+      "React Native",
+      "TypeScript",
+      "Expo Router",
+      "EAS Build",
+    ],
+    services: [
+      "Mobile app development",
+      "Graphic design",
+      "Full-stack web development",
+    ],
+    metrics: [
+      { value: "ES/EN", label: "App languages" },
+      { value: "Offline", label: "Study after install" },
+      { value: "Free", label: "No subscriptions" },
+    ],
+    featured: true,
   },
 ];
 

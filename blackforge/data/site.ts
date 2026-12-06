@@ -28,7 +28,7 @@ export const site: SiteConfig = {
 };
 
 export const stats: Stat[] = [
-  { value: "06", label: "Selected projects" },
+  { value: "07", label: "Selected projects" },
   { value: "02", label: "Senior team" },
   { value: "09", label: "Disciplines in house" },
   { value: "05", label: "News platforms live" },

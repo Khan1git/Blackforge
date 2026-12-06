@@ -75,7 +75,7 @@ export function Header() {
   }, [open]);
 
   return (
-    <header className="site-header sticky top-0 z-50 h-20 border-b border-t-2 border-line border-t-accent bg-bg">
+    <header className="site-header sticky top-0 z-50 h-16 border-b border-line bg-bg/95 backdrop-blur-md">
       <div className="shell flex h-full items-center justify-between gap-6">
         <Logo />
 

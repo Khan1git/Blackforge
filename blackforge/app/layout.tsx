@@ -1,8 +1,8 @@
 import type { Metadata, Viewport } from "next";
 import {
-  Bricolage_Grotesque,
-  Instrument_Sans,
-  Space_Mono,
+  IBM_Plex_Mono,
+  IBM_Plex_Sans,
+  Unbounded,
 } from "next/font/google";
 import "./globals.css";
 import { FloatingActions } from "@/components/layout/FloatingActions";
@@ -10,23 +10,23 @@ import { Footer } from "@/components/layout/Footer";
 import { Header } from "@/components/layout/Header";
 import { site } from "@/data/site";
 
-const instrumentSans = Instrument_Sans({
-  variable: "--font-instrument-sans",
+const ibmPlexSans = IBM_Plex_Sans({
+  variable: "--font-ibm-plex-sans",
+  subsets: ["latin"],
+  weight: ["400", "500", "600"],
+  display: "swap",
+});
+
+const unbounded = Unbounded({
+  variable: "--font-unbounded",
   subsets: ["latin"],
   display: "swap",
 });
 
-const bricolage = Bricolage_Grotesque({
-  variable: "--font-bricolage",
-  weight: "variable",
+const ibmPlexMono = IBM_Plex_Mono({
+  variable: "--font-ibm-plex-mono",
   subsets: ["latin"],
-  display: "swap",
-});
-
-const spaceMono = Space_Mono({
-  variable: "--font-space-mono",
-  weight: ["400", "700"],
-  subsets: ["latin"],
+  weight: ["400", "500"],
   display: "swap",
 });
 
@@ -90,8 +90,8 @@ export const viewport: Viewport = {
   width: "device-width",
   initialScale: 1,
   themeColor: [
-    { media: "(prefers-color-scheme: light)", color: "#f5f6f8" },
-    { media: "(prefers-color-scheme: dark)", color: "#070a10" },
+    { media: "(prefers-color-scheme: light)", color: "#f4f4f2" },
+    { media: "(prefers-color-scheme: dark)", color: "#0b0b0b" },
   ],
 };
 
@@ -103,7 +103,7 @@ export default function RootLayout({
   return (
     <html
       lang="en"
-      className={`${instrumentSans.variable} ${bricolage.variable} ${spaceMono.variable} h-full`}
+      className={`${ibmPlexSans.variable} ${unbounded.variable} ${ibmPlexMono.variable} h-full`}
       data-scroll-behavior="smooth"
       suppressHydrationWarning
     >

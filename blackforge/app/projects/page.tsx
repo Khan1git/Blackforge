@@ -8,7 +8,7 @@ import { pageMetadata } from "@/lib/metadata";
 export const metadata: Metadata = pageMetadata({
   title: "Work",
   description:
-    "Live BlackForge work: MenuMate, five local news platforms, and the web, mobile, search, and publishing systems behind them.",
+    "Live BlackForge work: MenuMate, Spain citizenship 2027, local news platforms, and the systems behind them.",
   path: "/projects",
 });
 
@@ -23,7 +23,7 @@ export default function ProjectsPage() {
             Work that <span className="text-accent">held up</span>.
           </>
         }
-        description="MenuMate, five live news platforms, and the work behind them. Filter by discipline or read the full case studies."
+        description="Mobile apps, live news platforms, and the work behind them. Filter by discipline or read the full case studies."
       />
 
       <div className="shell py-14 md:py-20">
