@@ -1,10 +1,97 @@
 import type { Project } from "@/lib/types";
-import { projectImages, spainCitizenshipGallery } from "@/data/visuals";
+import {
+  barExamNewsGallery,
+  beltiAiGallery,
+  beltiAiStoryReels,
+  centralParkNewsGallery,
+  crossBayCurrentGallery,
+  crossBayNewsGallery,
+  floCafeGallery,
+  howardBeachNewsGallery,
+  menuMateGallery,
+  projectImages,
+  spainCitizenshipGallery,
+} from "@/data/visuals";
 
 export const projects: Project[] = [
   {
-    slug: "menumate",
+    slug: "belti-ai",
     index: "01",
+    title: "Belti-Ai: a logistics desk you can talk to",
+    client: "Belti-Ai / BiltyDesk",
+    year: "2026",
+    category: "desktop-apps",
+    categoryLabel: "Desktop apps",
+    sector: "Logistics and freight",
+    location: "Pakistan / worldwide",
+    image: projectImages.beltiAi,
+    gallery: [...beltiAiGallery],
+    storyReels: [...beltiAiStoryReels],
+    summary:
+      "An Electron logistics desk with a tool-calling AI assistant — chat in plain language, confirm writes, and let the agent create memos, dispatches, and lookups for you.",
+    challenge:
+      "Freight desks drown in repetitive lookups and form entry. Operators want speed without giving an AI unchecked write access to live bilty, memo, and dispatch data.",
+    approach:
+      "We built Belti-Ai as a local-first Electron app with a supervised OpenRouter agent: typed tools for search and create flows, a confirm step before writes, and a chat UI operators already understand. The agent plans; the desk still owns the data.",
+    result:
+      "Clients can see the loop in seconds: ask → tool call → confirm → work saved. The assistant is useful because it acts inside the product, not beside it.",
+    tools: [
+      "Electron",
+      "React",
+      "TypeScript",
+      "SQLite",
+      "OpenRouter",
+      "Vite",
+    ],
+    services: [
+      "Full-stack web development",
+      "AI automation and agents",
+      "Graphic design",
+    ],
+    metrics: [
+      { value: "Chat", label: "Plain-language ops" },
+      { value: "Tools", label: "Real desk actions" },
+      { value: "Confirm", label: "Writes stay supervised" },
+    ],
+    featured: true,
+    url: "https://github.com/Khan1git/Belti-Ai",
+  },
+  {
+    slug: "flo-cafe",
+    index: "02",
+    title: "FloCafe: offline-first restaurant POS",
+    client: "FloCafe",
+    year: "2026",
+    category: "desktop-apps",
+    categoryLabel: "Desktop apps",
+    sector: "Food and hospitality",
+    location: "Worldwide",
+    image: projectImages.floCafe,
+    gallery: [...floCafeGallery],
+    summary:
+      "A free, offline-first restaurant POS with kitchen display, SQLite, thermal printing, and backup/restore — built to survive rush hour without the cloud.",
+    challenge:
+      "Busy cafés cannot freeze when the network drops. They need orders, KDS, receipts, and staff flows that stay reliable on a local machine.",
+    approach:
+      "We engineered an Electron POS around a local SQLite database, kitchen display stations, printer pipelines, migrations, and fail-closed backups — product reliability first, then polish.",
+    result:
+      "FloCafe runs as a durable desk system: take orders offline, push to KDS, print, back up, and restore without depending on a fragile SaaS hop.",
+    tools: ["Electron", "React", "TypeScript", "SQLite", "Node"],
+    services: [
+      "Full-stack web development",
+      "Graphic design",
+      "Hardware and IT support",
+    ],
+    metrics: [
+      { value: "Offline", label: "Works without cloud" },
+      { value: "KDS", label: "Kitchen display ready" },
+      { value: "SQLite", label: "Local source of truth" },
+    ],
+    featured: true,
+  },
+  {
+    slug: "menumate",
+    index: "03",
     title: "MenuMate: a menu-first app for curious eaters",
     client: "MenuMate",
     year: "2026",
@@ -13,6 +100,7 @@ export const projects: Project[] = [
     sector: "Food and hospitality",
     location: "United States",
     image: projectImages.menumate,
+    gallery: [...menuMateGallery],
     summary:
       "A mobile-first menu discovery app for restaurants, dishes, and the places worth coming back to.",
     challenge:
@@ -37,7 +125,7 @@ export const projects: Project[] = [
   },
   {
     slug: "central-park-news",
-    index: "02",
+    index: "04",
     title: "Central Park News: a daily newsroom for the park",
     client: "Central Park News",
     year: "2026",
@@ -46,6 +134,7 @@ export const projects: Project[] = [
     sector: "Local news and publishing",
     location: "Manhattan, New York",
     image: projectImages.centralParkNews,
+    gallery: [...centralParkNewsGallery],
     summary:
       "A daily newsroom for Central Park: events, wildlife, safety, park operations, and community stories.",
     challenge:
@@ -70,7 +159,7 @@ export const projects: Project[] = [
   },
   {
     slug: "cross-bay-current",
-    index: "03",
+    index: "05",
     title: "Cross Bay Current: real-time local reporting",
     client: "Cross Bay Current",
     year: "2026",
@@ -79,6 +168,7 @@ export const projects: Project[] = [
     sector: "Local news and publishing",
     location: "Queens, New York",
     image: projectImages.crossBayCurrent,
+    gallery: [...crossBayCurrentGallery],
     summary:
       "Real-time local reporting for the Cross Bay corridor, built for alerts, transit, and community updates.",
     challenge:
@@ -103,7 +193,7 @@ export const projects: Project[] = [
   },
   {
     slug: "cross-bay-news",
-    index: "04",
+    index: "06",
     title: "Cross Bay News: a local paper for the bay",
     client: "Cross Bay News",
     year: "2026",
@@ -112,6 +202,7 @@ export const projects: Project[] = [
     sector: "Local news and publishing",
     location: "Queens, New York",
     image: projectImages.crossBayNews,
+    gallery: [...crossBayNewsGallery],
     summary:
       "A local paper for Broad Channel, Rockaway, and Howard Beach, with daily reporting and a Friday briefing.",
     challenge:
@@ -132,7 +223,7 @@ export const projects: Project[] = [
   },
   {
     slug: "bar-exam-news",
-    index: "05",
+    index: "07",
     title: "Bar Exam News: a specialist legal newsroom",
     client: "Bar Exam News",
     year: "2026",
@@ -141,6 +232,7 @@ export const projects: Project[] = [
     sector: "Legal education and publishing",
     location: "United States",
     image: projectImages.barExamNews,
+    gallery: [...barExamNewsGallery],
     summary:
       "A specialist newsroom for bar exam policy, results, deadlines, and the NextGen Bar Exam.",
     challenge:
@@ -165,7 +257,7 @@ export const projects: Project[] = [
   },
   {
     slug: "howard-beach-news",
-    index: "06",
+    index: "08",
     title: "Howard Beach News: hyperlocal reporting at the shoreline",
     client: "Howard Beach News",
     year: "2026",
@@ -174,6 +266,7 @@ export const projects: Project[] = [
     sector: "Local news and publishing",
     location: "Queens, New York",
     image: projectImages.howardBeachNews,
+    gallery: [...howardBeachNewsGallery],
     summary:
       "Hyperlocal reporting for Howard Beach, Lindenwood, and Hamilton Beach.",
     challenge:
@@ -194,7 +287,7 @@ export const projects: Project[] = [
   },
   {
     slug: "spain-citizenship-2027",
-    index: "07",
+    index: "09",
     title: "Spain citizenship 2027: offline CCSE study on your phone",
     client: "Spain citizenship 2027",
     year: "2026",
@@ -218,6 +311,7 @@ export const projects: Project[] = [
       "TypeScript",
       "Expo Router",
       "EAS Build",
+      "Supabase",
     ],
     services: [
       "Mobile app development",
@@ -230,6 +324,7 @@ export const projects: Project[] = [
       { value: "Free", label: "No subscriptions" },
     ],
     featured: true,
+    url: "https://github.com/Khan1git/Spain-citizenship-2027",
   },
 ];
 

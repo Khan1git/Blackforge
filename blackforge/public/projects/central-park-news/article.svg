@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" role="img" aria-label="Central Park News article UI">
+  <rect width="1280" height="720" fill="#FFFFFF"/>
+  <text x="80" y="48" fill="#111827" font-family="Georgia,serif" font-size="20" font-weight="700">Central Park News</text>
+  <line x1="80" y1="70" x2="1200" y2="70" stroke="#E5E7EB"/>
+  <text x="80" y="110" fill="#2F6B4F" font-family="Segoe UI,sans-serif" font-size="12" font-weight="700" letter-spacing="1.5">SAFETY &amp; CRIME</text>
+  <text x="80" y="160" fill="#111827" font-family="Georgia,serif" font-size="36" font-weight="700">Service Academies Host Drone Competition in Central Park</text>
+  <text x="80" y="200" fill="#6B7280" font-family="Segoe UI,sans-serif" font-size="14">By newsroom · December 2026 · 4 min read</text>
+  <rect x="80" y="230" width="760" height="280" rx="12" fill="#E7F0EA"/>
+  <text x="110" y="290" fill="#111827" font-family="Georgia,serif" font-size="22" font-weight="700">The Short Version</text>
+  <text x="110" y="330" fill="#374151" font-family="Segoe UI,sans-serif" font-size="16">A scannable summary sits above the full report so readers</text>
+  <text x="110" y="358" fill="#374151" font-family="Segoe UI,sans-serif" font-size="16">can catch the facts fast on a phone — then keep reading.</text>
+  <text x="110" y="400" fill="#374151" font-family="Segoe UI,sans-serif" font-size="16">Category rails, search, archive, and Friday briefing share</text>
+  <text x="110" y="428" fill="#374151" font-family="Segoe UI,sans-serif" font-size="16">one publishing system across the local news network.</text>
+  <rect x="900" y="230" width="280" height="320" rx="12" fill="#F8FAFC" stroke="#E5E7EB"/>
+  <text x="920" y="270" fill="#111827" font-family="Segoe UI,sans-serif" font-size="14" font-weight="700">Related</text>
+  <text x="920" y="320" fill="#2F6B4F" font-family="Segoe UI,sans-serif" font-size="12">Safety &amp; Crime</text>
+         <text x="920" y="344" fill="#111827" font-family="Georgia,serif" font-size="15" font-weight="700">Central Park Commander Honors Father's Legacy</text><text x="920" y="390" fill="#2F6B4F" font-family="Segoe UI,sans-serif" font-size="12">Park Operations</text>
+         <text x="920" y="414" fill="#111827" font-family="Georgia,serif" font-size="15" font-weight="700">Harlem Meer Flood Reduction Project</text><text x="920" y="460" fill="#2F6B4F" font-family="Segoe UI,sans-serif" font-size="12">Park Events</text>
+         <text x="920" y="484" fill="#111827" font-family="Georgia,serif" font-size="15" font-weight="700">Wreath Interpretations Exhibit Opens</text>
+</svg>
