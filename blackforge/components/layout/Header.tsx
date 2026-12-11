@@ -75,7 +75,7 @@ export function Header() {
   }, [open]);
 
   return (
-    <header className="site-header sticky top-0 z-50 h-16 border-b border-line bg-bg/95 backdrop-blur-md">
+    <header className="site-header sticky top-0 z-50 h-14 border-b border-line bg-bg/95 backdrop-blur-md">
       <div className="shell flex h-full items-center justify-between gap-6">
         <Logo />
 
@@ -143,7 +143,7 @@ export function Header() {
           role="dialog"
           aria-modal="true"
           aria-label="Site navigation"
-          className="fixed inset-x-0 bottom-0 top-20 z-40 overflow-y-auto border-t border-line bg-bg lg:hidden"
+          className="fixed inset-x-0 bottom-0 top-14 z-40 overflow-y-auto border-t border-line bg-bg lg:hidden"
         >
           <div className="shell flex min-h-full flex-col py-8">
             <nav aria-label="Mobile">

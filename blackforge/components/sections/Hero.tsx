@@ -44,7 +44,7 @@ export function Hero() {
       />
 
       <div className="shell relative">
-        <div className="grid min-h-[min(88svh,860px)] items-end gap-12 pb-12 pt-28 md:pb-16 md:pt-32 lg:grid-cols-12 lg:gap-8 lg:pb-20">
+        <div className="grid items-start gap-10 pb-10 pt-8 md:gap-12 md:pb-12 md:pt-10 lg:grid-cols-12 lg:gap-8 lg:pb-14">
           <div className="lg:col-span-8">
             <motion.p
               className="font-display text-[clamp(1.35rem,2.8vw,2rem)] font-semibold tracking-[-0.045em] text-ink"
@@ -56,7 +56,7 @@ export function Hero() {
             </motion.p>
 
             <motion.h1
-              className="mt-6 max-w-[11ch] font-display text-[clamp(3.2rem,9.5vw,7.5rem)] font-bold leading-[0.88] tracking-[-0.06em] text-ink"
+              className="mt-4 max-w-[11ch] font-display text-[clamp(3.2rem,9.5vw,7.5rem)] font-bold leading-[0.88] tracking-[-0.06em] text-ink"
               initial={reduceMotion ? false : { opacity: 0, y: 24 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.65, delay: 0.05, ease }}
@@ -66,7 +66,7 @@ export function Hero() {
             </motion.h1>
 
             <motion.p
-              className="mt-8 max-w-[34ch] text-[clamp(1.05rem,1.4vw,1.2rem)] leading-relaxed text-muted"
+              className="mt-6 max-w-[34ch] text-[clamp(1.05rem,1.4vw,1.2rem)] leading-relaxed text-muted"
               initial={reduceMotion ? false : { opacity: 0, y: 16 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.55, delay: 0.12, ease }}
@@ -76,7 +76,7 @@ export function Hero() {
             </motion.p>
 
             <motion.div
-              className="mt-10 flex flex-wrap gap-3"
+              className="mt-8 flex flex-wrap gap-3"
               initial={reduceMotion ? false : { opacity: 0, y: 14 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.5, delay: 0.18, ease }}
