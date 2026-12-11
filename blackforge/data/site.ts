@@ -29,10 +29,10 @@ export const site: SiteConfig = {
 
 export const stats: Stat[] = [
   { value: "07", label: "Selected projects" },
-  { value: "02", label: "Senior team" },
   { value: "09", label: "Disciplines in house" },
   { value: "05", label: "News platforms live" },
+  { value: "01", label: "Business-day reply" },
 ];
 
 export const homeServicesIntro =
-  "Six core disciplines, one senior team. The full list runs to nine.";
+  "Six core disciplines on the home page. The full list runs to nine.";
