@@ -45,14 +45,8 @@ export const beltiAiStoryReels = [
   {
     title: "Chat → Approve → Arrivals",
     caption:
-      "Ask Claude to create a Lahore arrival (20 bilties · karya 300). ConfirmCard shows the real create_arrival summary + Details JSON with Reject / Approve. After Approve, Arrivals lists A-0249.",
+      "Ask Claude to create a Lahore arrival. ConfirmCard shows create_arrival Details, you Approve, the chat closes, and A-0249 appears on Arrivals.",
     src: "/projects/belti-ai/ai-chat-demo.svg",
-  },
-  {
-    title: "How AI is wired",
-    caption:
-      "Mapped from the app: AiChatWindow → Claude agent → tools (arrivals, memos, dispatches, bookings) → decide() → local SQLite.",
-    src: "/projects/belti-ai/ai-integration-demo.svg",
   },
 ] as const;
 
