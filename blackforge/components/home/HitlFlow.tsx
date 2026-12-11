@@ -12,7 +12,7 @@ export function HitlFlow() {
       viewBox="0 0 520 420"
       className="h-auto w-full"
       role="img"
-      aria-label="Human in the loop AI flow: ask, propose, approve, execute"
+      aria-label="AI write flow: ask, propose, approve, then save"
     >
       <defs>
         <linearGradient id="hitl-line" x1="0" y1="0" x2="1" y2="0">
@@ -43,7 +43,7 @@ export function HitlFlow() {
         fontSize="11"
         letterSpacing="0.14em"
       >
-        AI INTEGRATION
+        SUPERVISED WRITES
       </text>
       <text
         x="28"
@@ -53,7 +53,7 @@ export function HitlFlow() {
         fontSize="22"
         fontWeight="700"
       >
-        Human in the loop
+        Ask → Confirm → Done
       </text>
 
       {/* Connector path */}
@@ -147,7 +147,7 @@ export function HitlFlow() {
           fontSize="10"
           letterSpacing="0.12em"
         >
-          01 · HUMAN
+          01 · YOU
         </text>
         <text
           x="56"
@@ -157,7 +157,7 @@ export function HitlFlow() {
           fontSize="15"
           fontWeight="600"
         >
-          Asks in plain
+          Ask in chat
         </text>
         <text
           x="56"
@@ -167,7 +167,7 @@ export function HitlFlow() {
           fontSize="15"
           fontWeight="600"
         >
-          language
+          like a person
         </text>
       </g>
 
@@ -287,7 +287,7 @@ export function HitlFlow() {
           fontSize="15"
           fontWeight="600"
         >
-          Human Approves
+          ConfirmCard
         </text>
         <text
           x="176"
@@ -296,7 +296,7 @@ export function HitlFlow() {
           fontFamily="var(--font-ibm-plex-sans), sans-serif"
           fontSize="12"
         >
-          or Rejects — no silent writes
+          Approve or Reject
         </text>
       </g>
 
@@ -341,7 +341,7 @@ export function HitlFlow() {
           fontSize="10"
           letterSpacing="0.12em"
         >
-          04 · SYSTEM
+          04 · DESK
         </text>
         <text
           x="176"
@@ -351,7 +351,7 @@ export function HitlFlow() {
           fontSize="15"
           fontWeight="600"
         >
-          Executes &amp; saves
+          Saves to the desk
         </text>
         <text
           x="176"
@@ -360,7 +360,7 @@ export function HitlFlow() {
           fontFamily="var(--font-ibm-plex-sans), sans-serif"
           fontSize="12"
         >
-          Record lands in the product
+          Only after Approve
         </text>
       </g>
     </svg>

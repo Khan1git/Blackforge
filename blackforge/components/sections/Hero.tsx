@@ -254,29 +254,29 @@ export function Hero() {
             </motion.div>
           </div>
 
-          {/* Human-in-the-loop AI flow — not a project screenshot */}
+          {/* Supervised AI write flow */}
           <motion.div
-            className="relative lg:col-span-5"
+            className="relative mx-auto w-full max-w-[22rem] lg:col-span-5 lg:mx-0 lg:max-w-[24rem] lg:justify-self-end"
             initial={reduceMotion ? false : { opacity: 0, x: 28 }}
             animate={{ opacity: 1, x: 0 }}
             transition={{ duration: 0.7, delay: 0.12, ease }}
           >
-            <div className="relative overflow-hidden rounded-[1rem] border border-line shadow-[0_24px_80px_-32px_color-mix(in_srgb,var(--ink)_35%,transparent)]">
+            <div className="relative overflow-hidden rounded-[0.85rem] border border-line">
               <motion.div
                 aria-hidden
-                className="pointer-events-none absolute -inset-px rounded-[1rem] border border-accent/40"
+                className="pointer-events-none absolute -inset-px rounded-[0.85rem] border border-accent/35"
                 animate={
                   reduceMotion
                     ? undefined
-                    : { opacity: [0.25, 0.65, 0.25] }
+                    : { opacity: [0.25, 0.6, 0.25] }
                 }
                 transition={{ duration: 4.5, repeat: Infinity, ease: "easeInOut" }}
               />
               <HitlFlow />
             </div>
-            <p className="mt-4 max-w-[36ch] text-sm leading-relaxed text-muted">
-              Agents propose. People decide. Writes only run after Approve —
-              the same loop we ship into desks and products.
+            <p className="mt-3 text-sm leading-relaxed text-muted">
+              The agent drafts the write. You tap Approve. Then it lands in the
+              product.
             </p>
           </motion.div>
         </div>
