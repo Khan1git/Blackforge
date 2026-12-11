@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" role="img" aria-label="FloCafe KDS UI">
+  <rect width="1280" height="720" fill="#1A1410"/>
+  <text x="40" y="48" fill="#F3EBE4" font-family="Segoe UI,sans-serif" font-size="22" font-weight="700">Kitchen Display</text>
+  <text x="40" y="76" fill="#A89080" font-family="Segoe UI,sans-serif" font-size="13">Station · Hot bar · Live tickets</text>
+  <rect x="40" y="120" width="280" height="220" rx="14" fill="#2A201A" stroke="#3C241B"/>
+      <text x="60" y="160" fill="#F3EBE4" font-family="IBM Plex Mono,monospace" font-size="18" font-weight="700">#1842</text>
+      <rect x="220" y="142" width="70" height="24" rx="12" fill="#10B981"/><text x="255" y="159" text-anchor="middle" fill="#04110A" font-size="11" font-weight="700" font-family="Segoe UI,sans-serif">NEW</text>
+      <text x="60" y="210" fill="#E6D9CF" font-family="Segoe UI,sans-serif" font-size="15">2× Latte · 1× Flat white</text>
+      <rect x="60" y="280" width="240" height="36" rx="8" fill="#3C241B"/><text x="180" y="303" text-anchor="middle" fill="#F3EBE4" font-family="Segoe UI,sans-serif" font-size="13">Bump</text><rect x="340" y="120" width="280" height="220" rx="14" fill="#2A201A" stroke="#3C241B"/>
+      <text x="360" y="160" fill="#F3EBE4" font-family="IBM Plex Mono,monospace" font-size="18" font-weight="700">#1841</text>
+      <rect x="520" y="142" width="70" height="24" rx="12" fill="#F59E0B"/><text x="555" y="159" text-anchor="middle" fill="#04110A" font-size="11" font-weight="700" font-family="Segoe UI,sans-serif">PREP</text>
+      <text x="360" y="210" fill="#E6D9CF" font-family="Segoe UI,sans-serif" font-size="15">1× Cappuccino · croissant</text>
+      <rect x="360" y="280" width="240" height="36" rx="8" fill="#3C241B"/><text x="480" y="303" text-anchor="middle" fill="#F3EBE4" font-family="Segoe UI,sans-serif" font-size="13">Bump</text><rect x="640" y="120" width="280" height="220" rx="14" fill="#2A201A" stroke="#3C241B"/>
+      <text x="660" y="160" fill="#F3EBE4" font-family="IBM Plex Mono,monospace" font-size="18" font-weight="700">#1840</text>
+      <rect x="820" y="142" width="70" height="24" rx="12" fill="#3B82F6"/><text x="855" y="159" text-anchor="middle" fill="#04110A" font-size="11" font-weight="700" font-family="Segoe UI,sans-serif">READY</text>
+      <text x="660" y="210" fill="#E6D9CF" font-family="Segoe UI,sans-serif" font-size="15">Espresso · bagel</text>
+      <rect x="660" y="280" width="240" height="36" rx="8" fill="#3C241B"/><text x="780" y="303" text-anchor="middle" fill="#F3EBE4" font-family="Segoe UI,sans-serif" font-size="13">Bump</text><rect x="940" y="120" width="280" height="220" rx="14" fill="#2A201A" stroke="#3C241B"/>
+      <text x="960" y="160" fill="#F3EBE4" font-family="IBM Plex Mono,monospace" font-size="18" font-weight="700">#1839</text>
+      <rect x="1120" y="142" width="70" height="24" rx="12" fill="#10B981"/><text x="1155" y="159" text-anchor="middle" fill="#04110A" font-size="11" font-weight="700" font-family="Segoe UI,sans-serif">NEW</text>
+      <text x="960" y="210" fill="#E6D9CF" font-family="Segoe UI,sans-serif" font-size="15">Tea · juice</text>
+      <rect x="960" y="280" width="240" height="36" rx="8" fill="#3C241B"/><text x="1080" y="303" text-anchor="middle" fill="#F3EBE4" font-family="Segoe UI,sans-serif" font-size="13">Bump</text>
+</svg>

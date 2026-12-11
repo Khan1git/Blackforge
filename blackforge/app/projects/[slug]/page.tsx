@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { Suspense } from "react";
 import Link from "next/link";
 import { notFound } from "next/navigation";
+import { AiStoryReel } from "@/components/projects/AiStoryReel";
 import { ProjectGallery } from "@/components/projects/ProjectGallery";
 import { ProjectPlate } from "@/components/projects/ProjectPlate";
 import { CtaBand } from "@/components/sections/CtaBand";
@@ -67,7 +68,9 @@ async function ProjectArticle({
   const currentIndex = projects.findIndex((item) => item.slug === project.slug);
   const next = projects[(currentIndex + 1) % projects.length] ?? project;
   const gallery = project.gallery ?? [];
+  const storyReels = project.storyReels ?? [];
   const hasGallery = gallery.length > 0;
+  const hasStoryReels = storyReels.length > 0;
 
   return (
     <article>
@@ -89,6 +92,10 @@ async function ProjectArticle({
           <ProjectPlate project={project} large />
         </div>
       )}
+
+      {hasStoryReels ? (
+        <AiStoryReel reels={storyReels} client={project.client} />
+      ) : null}
 
       <header className="border-b border-line">
         <div className="shell py-12 md:py-16">

@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" role="img" aria-label="Howard Beach News homepage UI">
+  <rect width="1280" height="720" fill="#F8FAFC"/>
+  <rect width="1280" height="64" fill="#FFFFFF"/>
+  <text x="40" y="42" fill="#111827" font-family="Georgia,serif" font-size="26" font-weight="700">Howard Beach News</text>
+  <text x="1240" y="40" text-anchor="end" fill="#6B7280" font-family="Segoe UI,sans-serif" font-size="12" letter-spacing="1">HOWARD BEACH · LINDENWOOD · HAMILTON BEACH</text>
+  <line x1="0" y1="64" x2="1280" y2="64" stroke="#E5E7EB"/>
+  <rect y="64" width="1280" height="40" fill="#FFFFFF"/>
+  <text x="70" y="118" fill="#444444" font-family="Segoe UI,sans-serif" font-size="13">Weather</text><text x="220" y="118" fill="#444444" font-family="Segoe UI,sans-serif" font-size="13">Transit</text><text x="370" y="118" fill="#444444" font-family="Segoe UI,sans-serif" font-size="13">Schools</text><text x="520" y="118" fill="#444444" font-family="Segoe UI,sans-serif" font-size="13">Safety</text><text x="670" y="118" fill="#444444" font-family="Segoe UI,sans-serif" font-size="13">Flood</text><text x="820" y="118" fill="#444444" font-family="Segoe UI,sans-serif" font-size="13">Calendar</text>
+  <line x1="0" y1="104" x2="1280" y2="104" stroke="#E5E7EB"/>
+
+  <text x="40" y="150" fill="#1E5F8A" font-family="Segoe UI,sans-serif" font-size="12" font-weight="700" letter-spacing="1.5">TODAY'S TOP STORY</text>
+  <rect x="40" y="170" width="620" height="320" rx="12" fill="#FFFFFF" stroke="#E5E7EB"/>
+  <rect x="40" y="170" width="620" height="150" rx="12" fill="#E6F1F7"/>
+  <rect x="40" y="300" width="620" height="20" fill="#E6F1F7"/>
+  <text x="64" y="360" fill="#111827" font-family="Georgia,serif" font-size="28" font-weight="700">Shoreline briefing: weather, transit, and neighborhood news</text>
+  <text x="64" y="396" fill="#6B7280" font-family="Segoe UI,sans-serif" font-size="14">The Short Version · live local reporting</text>
+  <rect x="64" y="430" width="160" height="36" rx="8" fill="#1E5F8A"/>
+  <text x="144" y="453" text-anchor="middle" fill="#FFFFFF" font-family="Segoe UI,sans-serif" font-size="13" font-weight="600">Continue Reading</text>
+
+  <text x="700" y="150" fill="#111827" font-family="Segoe UI,sans-serif" font-size="14" font-weight="700">More Stories</text>
+  
+      <rect x="700" y="200" width="500" height="96" rx="10" fill="#FFFFFF" stroke="#E5E7EB"/>
+      <text x="720" y="230" fill="#1E5F8A" font-family="Segoe UI,sans-serif" font-size="12" font-weight="600">Weather</text>
+      <text x="720" y="258" fill="#111827" font-family="Georgia,serif" font-size="18" font-weight="700">Near-record December warmth</text>
+      <text x="720" y="282" fill="#6B7280" font-family="Segoe UI,sans-serif" font-size="12">Continue reading →</text>
+      <rect x="700" y="310" width="500" height="96" rx="10" fill="#FFFFFF" stroke="#E5E7EB"/>
+      <text x="720" y="340" fill="#1E5F8A" font-family="Segoe UI,sans-serif" font-size="12" font-weight="600">Schools</text>
+      <text x="720" y="368" fill="#111827" font-family="Georgia,serif" font-size="18" font-weight="700">Local board agenda</text>
+      <text x="720" y="392" fill="#6B7280" font-family="Segoe UI,sans-serif" font-size="12">Continue reading →</text>
+      <rect x="700" y="420" width="500" height="96" rx="10" fill="#FFFFFF" stroke="#E5E7EB"/>
+      <text x="720" y="450" fill="#1E5F8A" font-family="Segoe UI,sans-serif" font-size="12" font-weight="600">Safety</text>
+      <text x="720" y="478" fill="#111827" font-family="Georgia,serif" font-size="18" font-weight="700">Weekend patrol notes</text>
+      <text x="720" y="502" fill="#6B7280" font-family="Segoe UI,sans-serif" font-size="12">Continue reading →</text>
+
+  <text x="40" y="530" fill="#111827" font-family="Segoe UI,sans-serif" font-size="14" font-weight="700">At a glance</text>
+  <rect x="40" y="200" width="280" height="40" rx="8" fill="#E6F1F7"/><text x="56" y="225" fill="#1E5F8A" font-family="Segoe UI,sans-serif" font-size="13" font-weight="600">Flood gate status</text><rect x="40" y="248" width="280" height="40" rx="8" fill="#E6F1F7"/><text x="56" y="273" fill="#1E5F8A" font-family="Segoe UI,sans-serif" font-size="13" font-weight="600">A train status</text><rect x="40" y="296" width="280" height="40" rx="8" fill="#E6F1F7"/><text x="56" y="321" fill="#1E5F8A" font-family="Segoe UI,sans-serif" font-size="13" font-weight="600">Friday newsletter</text>
+
+  <rect x="360" y="540" width="520" height="140" rx="12" fill="#1E5F8A"/>
+  <text x="390" y="590" fill="#FFFFFF" font-family="Georgia,serif" font-size="24" font-weight="700">Friday Briefing</text>
+  <text x="390" y="622" fill="#E5E7EB" font-family="Segoe UI,sans-serif" font-size="14">Local updates in your inbox every Friday.</text>
+  <rect x="390" y="640" width="220" height="24" rx="6" fill="#FFFFFF" opacity="0.9"/>
+  <rect x="620" y="638" width="100" height="28" rx="6" fill="#1E5F8A"/>
+  <text x="670" y="657" text-anchor="middle" fill="#FFFFFF" font-family="Segoe UI,sans-serif" font-size="12" font-weight="700">Subscribe</text>
+</svg>

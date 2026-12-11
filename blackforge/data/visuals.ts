@@ -1,5 +1,4 @@
-// Temporary editorial photography. Replace these remote URLs with local,
-// licensed images in /public before launch.
+// Temporary editorial photography for marketing bands only.
 const unsplash = (id: string, width = 1600) =>
   `https://images.unsplash.com/${id}?auto=format&fit=crop&w=${width}&q=80`;
 
@@ -12,14 +11,17 @@ export const visuals = {
   },
 };
 
+/** Project card covers — local UI SVGs (or Spain phone shots). */
 export const projectImages = {
-  menumate: unsplash("photo-1517248135467-4c7edcad34c4", 1600),
-  centralParkNews: unsplash("photo-1504711434969-e33886168f5c", 1600),
-  crossBayCurrent: unsplash("photo-1439405326854-014607f694d7", 1600),
-  crossBayNews: unsplash("photo-1449824913935-59a10b8d2000", 1600),
-  barExamNews: unsplash("photo-1589391886645-d51941baf7fb", 1600),
-  howardBeachNews: unsplash("photo-1519046904884-53103b34b206", 1600),
+  menumate: "/projects/menumate/cover.svg",
+  centralParkNews: "/projects/central-park-news/cover.svg",
+  crossBayCurrent: "/projects/cross-bay-current/cover.svg",
+  crossBayNews: "/projects/cross-bay-news/cover.svg",
+  barExamNews: "/projects/bar-exam-news/cover.svg",
+  howardBeachNews: "/projects/howard-beach-news/cover.svg",
   spainCitizenship2027: "/projects/spain-citizenship-2027/home.jpg",
+  beltiAi: "/projects/belti-ai/cover.svg",
+  floCafe: "/projects/flo-cafe/cover.svg",
 };
 
 export const spainCitizenshipGallery = [
@@ -28,4 +30,61 @@ export const spainCitizenshipGallery = [
   "/projects/spain-citizenship-2027/practice.jpg",
   "/projects/spain-citizenship-2027/progress.jpg",
   "/projects/spain-citizenship-2027/settings.png",
+] as const;
+
+/** UI frames traced from Belti-Ai Plan HTML + live React (tokens, rail, chat). */
+export const beltiAiGallery = [
+  "/projects/belti-ai/cover.svg",
+  "/projects/belti-ai/ai-chat-demo.svg",
+  "/projects/belti-ai/ai-integration-demo.svg",
+] as const;
+
+export const beltiAiStoryReels = [
+  {
+    title: "Chat → Approve → Done",
+    caption:
+      "Ask Claude to create a Lahore arrival (20 bilties · karya 300 · 4pm). AI shows the JSON with Reject / Approve. After Approve: Record saved.",
+    src: "/projects/belti-ai/ai-chat-demo.svg",
+  },
+  {
+    title: "How AI is wired",
+    caption:
+      "Mapped from the app: AiChatWindow → Claude agent → tools (arrivals, memos, dispatches, bookings) → decide() → local SQLite.",
+    src: "/projects/belti-ai/ai-integration-demo.svg",
+  },
+] as const;
+
+export const floCafeGallery = [
+  "/projects/flo-cafe/cover.svg",
+  "/projects/flo-cafe/kds.svg",
+] as const;
+
+export const menuMateGallery = [
+  "/projects/menumate/cover.svg",
+  "/projects/menumate/app-flow.svg",
+] as const;
+
+export const centralParkNewsGallery = [
+  "/projects/central-park-news/cover.svg",
+  "/projects/central-park-news/article.svg",
+] as const;
+
+export const crossBayCurrentGallery = [
+  "/projects/cross-bay-current/cover.svg",
+  "/projects/cross-bay-current/article.svg",
+] as const;
+
+export const crossBayNewsGallery = [
+  "/projects/cross-bay-news/cover.svg",
+  "/projects/cross-bay-news/article.svg",
+] as const;
+
+export const barExamNewsGallery = [
+  "/projects/bar-exam-news/cover.svg",
+  "/projects/bar-exam-news/article.svg",
+] as const;
+
+export const howardBeachNewsGallery = [
+  "/projects/howard-beach-news/cover.svg",
+  "/projects/howard-beach-news/article.svg",
 ] as const;

@@ -1,0 +1,120 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 640" role="img" aria-label="BiltyDesk AI: create arrival, approve JSON, record saved">
+  <rect width="960" height="640" fill="#F4F5F7"/>
+
+  <!-- dimmed desk -->
+  <rect x="0" y="0" width="72" height="640" fill="#FFFFFF" stroke="#D9DCE2"/>
+  <rect x="5" y="12" width="62" height="48" rx="8" fill="#D9F0E8"/>
+  <text x="36" y="40" text-anchor="middle" fill="#0B5E48" font-family="'IBM Plex Sans', sans-serif" font-size="9">Dash</text>
+  <rect x="88" y="24" width="200" height="36" rx="5" fill="#FFFFFF" stroke="#D9DCE2"/>
+  <rect x="300" y="24" width="200" height="36" rx="5" fill="#FFFFFF" stroke="#D9DCE2"/>
+  <rect x="88" y="80" width="520" height="280" rx="7" fill="#FFFFFF" stroke="#D9DCE2" opacity="0.45"/>
+
+  <!-- AI window -->
+  <g>
+    <rect x="480" y="40" width="430" height="560" rx="14" fill="#FFFFFF" stroke="#C5C9D1" stroke-width="1.5"/>
+    <rect x="480" y="40" width="430" height="52" rx="14" fill="#FFFFFF"/>
+    <path d="M480 78h430" stroke="#D9DCE2"/>
+    <rect x="496" y="52" width="28" height="28" rx="8" fill="#D9F0E8"/>
+    <path d="M504 62h12a4 4 0 010 8h-6l-4 3v-3a5 5 0 01-3-4 5 5 0 014-4z" fill="none" stroke="#0B5E48" stroke-width="1.5"/>
+    <text x="534" y="64" fill="#1A1D23" font-family="'IBM Plex Sans', sans-serif" font-size="13" font-weight="600">BiltyDesk Assistant</text>
+    <text x="534" y="80" fill="#5F6672" font-family="'IBM Plex Sans', sans-serif" font-size="11">
+      Ready · Claude
+      <animate attributeName="opacity" values="1;0;0;0;1" keyTimes="0;0.16;0.55;0.72;1" dur="20s" repeatCount="indefinite"/>
+    </text>
+    <text x="534" y="80" fill="#0B5E48" font-family="'IBM Plex Sans', sans-serif" font-size="11" opacity="0">Thinking
+      <animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.14;0.26;0.30;1" dur="20s" repeatCount="indefinite"/>
+    </text>
+    <text x="534" y="80" fill="#6B4300" font-family="'IBM Plex Sans', sans-serif" font-size="11" opacity="0">Approval needed
+      <animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.30;0.34;0.58;0.62;1" dur="20s" repeatCount="indefinite"/>
+    </text>
+
+    <rect x="480" y="92" width="430" height="430" fill="#F4F5F7"/>
+
+    <!-- captions -->
+    <text x="700" y="615" text-anchor="middle" fill="#5F6672" font-family="'IBM Plex Sans', sans-serif" font-size="12">
+      1 · Ask Claude to create the arrival
+      <animate attributeName="opacity" values="1;1;0;0;0;1" keyTimes="0;0.14;0.16;0.9;0.98;1" dur="20s" repeatCount="indefinite"/>
+    </text>
+    <text x="700" y="615" text-anchor="middle" fill="#6B4300" font-family="'IBM Plex Sans', sans-serif" font-size="12" font-weight="600" opacity="0">
+      2 · Review JSON · Reject or Approve
+      <animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.28;0.32;0.58;0.62;1" dur="20s" repeatCount="indefinite"/>
+    </text>
+    <text x="700" y="615" text-anchor="middle" fill="#0B5E48" font-family="'IBM Plex Sans', sans-serif" font-size="12" font-weight="600" opacity="0">
+      3 · Record saved in the desk
+      <animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.58;0.62;0.92;1" dur="20s" repeatCount="indefinite"/>
+    </text>
+
+    <!-- USER MESSAGE -->
+    <g opacity="0">
+      <animate attributeName="opacity" values="0;1;1;1;1;0" keyTimes="0;0.06;0.35;0.75;0.95;1" dur="20s" repeatCount="indefinite"/>
+      <rect x="560" y="108" width="330" height="100" rx="16" fill="#0F7B5F"/>
+      <text x="576" y="132" fill="#fff" font-family="'IBM Plex Sans', sans-serif" font-size="12.5">Create a record — truck arrived from</text>
+      <text x="576" y="152" fill="#fff" font-family="'IBM Plex Sans', sans-serif" font-size="12.5">Lahore having 20 bilties. Karya of each</text>
+      <text x="576" y="172" fill="#fff" font-family="'IBM Plex Sans', sans-serif" font-size="12.5">bilty is 300. Arrived today at 4pm.</text>
+      <text x="576" y="194" fill="#D9F0E8" font-family="'IBM Plex Sans', sans-serif" font-size="11">Please save this arrival</text>
+    </g>
+
+    <!-- thinking -->
+    <g opacity="0">
+      <animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.12;0.14;0.26;0.30;1" dur="20s" repeatCount="indefinite"/>
+      <rect x="496" y="230" width="28" height="28" rx="8" fill="#D9F0E8"/>
+      <rect x="532" y="230" width="150" height="42" rx="16" fill="#FFFFFF" stroke="#D9DCE2"/>
+      <circle cx="556" cy="251" r="3" fill="#0F7B5F"><animate attributeName="cy" values="251;246;251" dur="0.55s" repeatCount="indefinite"/></circle>
+      <circle cx="568" cy="251" r="3" fill="#0F7B5F"><animate attributeName="cy" values="251;246;251" dur="0.55s" begin="0.12s" repeatCount="indefinite"/></circle>
+      <circle cx="580" cy="251" r="3" fill="#0F7B5F"><animate attributeName="cy" values="251;246;251" dur="0.55s" begin="0.24s" repeatCount="indefinite"/></circle>
+      <text x="596" y="255" fill="#5F6672" font-family="'IBM Plex Sans', sans-serif" font-size="11">Thinking</text>
+    </g>
+
+    <!-- CONFIRM + JSON -->
+    <g opacity="0">
+      <animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.28;0.32;0.58;0.64;1" dur="20s" repeatCount="indefinite"/>
+      <rect x="496" y="226" width="398" height="280" rx="16" fill="#FFFFFF" stroke="#C5C9D1"/>
+      <rect x="512" y="242" width="24" height="24" rx="6" fill="#D9F0E8"/>
+      <text x="520" y="259" fill="#0B5E48" font-family="'IBM Plex Sans', sans-serif" font-size="13" font-weight="700">!</text>
+      <text x="544" y="259" fill="#1A1D23" font-family="'IBM Plex Sans', sans-serif" font-size="13" font-weight="600">Approval needed</text>
+      <text x="512" y="286" fill="#444B57" font-family="'IBM Plex Sans', sans-serif" font-size="12">Create arrival · truck from Lahore · 20 bilties</text>
+
+      <!-- JSON block -->
+      <rect x="512" y="300" width="366" height="140" rx="10" fill="#1A1D23"/>
+      <text x="528" y="322" fill="#7DFFB3" font-family="'IBM Plex Mono', Consolas, monospace" font-size="11">{</text>
+      <text x="540" y="340" fill="#D8DBE0" font-family="'IBM Plex Mono', Consolas, monospace" font-size="10.5">"from": "Lahore",</text>
+      <text x="540" y="358" fill="#D8DBE0" font-family="'IBM Plex Mono', Consolas, monospace" font-size="10.5">"bilties": 20,</text>
+      <text x="540" y="376" fill="#D8DBE0" font-family="'IBM Plex Mono', Consolas, monospace" font-size="10.5">"karya_each": 300,</text>
+      <text x="540" y="394" fill="#D8DBE0" font-family="'IBM Plex Mono', Consolas, monospace" font-size="10.5">"arrived_at": "today 4:00 PM",</text>
+      <text x="540" y="412" fill="#D8DBE0" font-family="'IBM Plex Mono', Consolas, monospace" font-size="10.5">"total_karya": 6000</text>
+      <text x="528" y="430" fill="#7DFFB3" font-family="'IBM Plex Mono', Consolas, monospace" font-size="11">}</text>
+
+      <rect x="660" y="456" width="78" height="32" rx="6" fill="#FFFFFF" stroke="#C5C9D1"/>
+      <text x="699" y="477" text-anchor="middle" fill="#8A1C1C" font-family="'IBM Plex Sans', sans-serif" font-size="12" font-weight="600">Reject</text>
+      <rect x="748" y="456" width="98" height="32" rx="6" fill="#0F7B5F"/>
+      <text x="797" y="477" text-anchor="middle" fill="#fff" font-family="'IBM Plex Sans', sans-serif" font-size="12" font-weight="600">Approve</text>
+      <circle cx="797" cy="472" r="0" fill="#0F7B5F" opacity="0.28">
+        <animate attributeName="r" values="0;26;0" keyTimes="0;0.45;1" dur="20s" begin="9s" repeatCount="indefinite"/>
+      </circle>
+    </g>
+
+    <!-- RECORD SAVED -->
+    <g opacity="0">
+      <animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.60;0.64;0.92;1" dur="20s" repeatCount="indefinite"/>
+      <rect x="496" y="250" width="28" height="28" rx="8" fill="#D9F0E8"/>
+      <rect x="532" y="250" width="360" height="130" rx="16" fill="#FFFFFF" stroke="#D9DCE2"/>
+      <text x="548" y="286" fill="#0B5E48" font-family="'IBM Plex Sans', sans-serif" font-size="15" font-weight="600">✔ Approved · Record saved</text>
+      <text x="548" y="314" fill="#1A1D23" font-family="'IBM Plex Sans', sans-serif" font-size="13">Arrival from Lahore saved with 20 bilties.</text>
+      <text x="548" y="336" fill="#444B57" font-family="'IBM Plex Sans', sans-serif" font-size="13">Karya 300 each · total Rs. 6,000 · 4:00 PM</text>
+      <text x="548" y="360" fill="#5F6672" font-family="'IBM Plex Sans', sans-serif" font-size="12">Visible under Arrivals · ready for memo</text>
+    </g>
+
+    <!-- composer -->
+    <rect x="480" y="522" width="430" height="78" fill="#FFFFFF"/>
+    <path d="M480 522h430" stroke="#D9DCE2"/>
+    <rect x="496" y="538" width="360" height="40" rx="10" fill="#F4F5F7" stroke="#C5C9D1"/>
+    <text x="510" y="563" fill="#5F6672" font-family="'IBM Plex Sans', sans-serif" font-size="12">Ask about arrivals, memos, dispatches…</text>
+    <rect x="866" y="542" width="28" height="32" rx="8" fill="#0F7B5F"/>
+    <path d="M874 552l12 6-12 6z" fill="#fff"/>
+  </g>
+
+  <rect x="480" y="608" width="430" height="3" rx="1.5" fill="#D9DCE2"/>
+  <rect x="480" y="608" width="430" height="3" rx="1.5" fill="#0F7B5F">
+    <animate attributeName="width" values="0;430;430;0" keyTimes="0;0.92;0.97;1" dur="20s" repeatCount="indefinite"/>
+  </rect>
+</svg>

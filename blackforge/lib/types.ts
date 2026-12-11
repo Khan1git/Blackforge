@@ -44,6 +44,12 @@ export interface ProjectMetric {
   label: string;
 }
 
+export interface ProjectStoryReel {
+  title: string;
+  caption: string;
+  src: string;
+}
+
 export interface Project {
   slug: string;
   index: string;
@@ -57,6 +63,8 @@ export interface Project {
   image: string;
   /** Optional product screenshots for the case study page. */
   gallery?: string[];
+  /** Looping SVG “video” demos (chat / integration stories). */
+  storyReels?: ProjectStoryReel[];
   summary: string;
   challenge: string;
   approach: string;
