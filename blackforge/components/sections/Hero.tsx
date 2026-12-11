@@ -10,6 +10,7 @@ import {
   AnimatePresence,
 } from "motion/react";
 import { useEffect, useState, type PointerEvent } from "react";
+import { HitlFlow } from "@/components/home/HitlFlow";
 import { ArrowIcon, ButtonLink } from "@/components/ui/Button";
 import { site } from "@/data/site";
 
@@ -253,60 +254,30 @@ export function Hero() {
             </motion.div>
           </div>
 
-          {/* Live product frame — real UI, not stock */}
+          {/* Human-in-the-loop AI flow — not a project screenshot */}
           <motion.div
             className="relative lg:col-span-5"
-            initial={reduceMotion ? false : { opacity: 0, x: 28, rotate: 1.5 }}
-            animate={{ opacity: 1, x: 0, rotate: 0 }}
+            initial={reduceMotion ? false : { opacity: 0, x: 28 }}
+            animate={{ opacity: 1, x: 0 }}
             transition={{ duration: 0.7, delay: 0.12, ease }}
           >
-            <div className="relative">
+            <div className="relative overflow-hidden rounded-[1rem] border border-line shadow-[0_24px_80px_-32px_color-mix(in_srgb,var(--ink)_35%,transparent)]">
               <motion.div
                 aria-hidden
-                className="absolute -inset-3 rounded-[1.25rem] border border-accent/30"
+                className="pointer-events-none absolute -inset-px rounded-[1rem] border border-accent/40"
                 animate={
                   reduceMotion
                     ? undefined
-                    : { opacity: [0.35, 0.7, 0.35], scale: [1, 1.01, 1] }
+                    : { opacity: [0.25, 0.65, 0.25] }
                 }
                 transition={{ duration: 4.5, repeat: Infinity, ease: "easeInOut" }}
               />
-              <div className="overflow-hidden rounded-[1rem] border border-line bg-surface shadow-[0_24px_80px_-32px_color-mix(in_srgb,var(--ink)_45%,transparent)]">
-                <div className="flex items-center gap-2 border-b border-line bg-bg px-3 py-2">
-                  <span className="h-2 w-2 rounded-full bg-accent/80" />
-                  <span className="h-2 w-2 rounded-full bg-line" />
-                  <span className="h-2 w-2 rounded-full bg-line" />
-                  <span className="ml-2 font-mono text-[10px] uppercase tracking-[0.16em] text-muted">
-                    biltydesk · live ui
-                  </span>
-                </div>
-                {/* eslint-disable-next-line @next/next/no-img-element */}
-                <img
-                  src="/projects/belti-ai/cover.svg"
-                  alt="BiltyDesk product interface"
-                  className="aspect-[16/10] w-full object-cover object-top"
-                />
-              </div>
-
-              <motion.div
-                className="absolute -bottom-4 left-4 right-4 flex items-center justify-between gap-3 border border-line bg-bg/95 px-4 py-3 backdrop-blur-md md:-bottom-5"
-                initial={reduceMotion ? false : { y: 16, opacity: 0 }}
-                animate={{ y: 0, opacity: 1 }}
-                transition={{ duration: 0.5, delay: 0.35, ease }}
-              >
-                <div>
-                  <p className="label text-accent">Signal</p>
-                  <p className="mt-1 text-sm text-ink">Ask → Approve → Arrivals</p>
-                </div>
-                <Link
-                  href="/projects/belti-ai"
-                  className="label inline-flex items-center gap-1 text-muted transition-colors hover:text-accent"
-                >
-                  Case
-                  <ArrowIcon className="h-3 w-3" />
-                </Link>
-              </motion.div>
+              <HitlFlow />
             </div>
+            <p className="mt-4 max-w-[36ch] text-sm leading-relaxed text-muted">
+              Agents propose. People decide. Writes only run after Approve —
+              the same loop we ship into desks and products.
+            </p>
           </motion.div>
         </div>
       </div>
