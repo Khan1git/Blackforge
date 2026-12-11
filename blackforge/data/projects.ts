@@ -32,15 +32,15 @@ export const projects: Project[] = [
     challenge:
       "Freight desks drown in repetitive lookups and form entry. Operators want speed without giving an AI unchecked write access to live bilty, memo, and dispatch data.",
     approach:
-      "We built Belti-Ai as a local-first Electron app with a supervised OpenRouter agent: typed tools for search and create flows, a confirm step before writes, and a chat UI operators already understand. The agent plans; the desk still owns the data.",
+      "We built Belti-Ai as a local-first Electron app with a supervised Claude agent: typed tools for search and create flows, ConfirmCard before writes, and a chat UI operators already understand. The agent plans; the desk still owns the data.",
     result:
-      "Clients can see the loop in seconds: ask → tool call → confirm → work saved. The assistant is useful because it acts inside the product, not beside it.",
+      "Clients can see the loop in seconds: ask → ConfirmCard → Approve → record on Arrivals. The assistant acts inside the product, not beside it.",
     tools: [
       "Electron",
       "React",
       "TypeScript",
       "SQLite",
-      "OpenRouter",
+      "Claude",
       "Vite",
     ],
     services: [

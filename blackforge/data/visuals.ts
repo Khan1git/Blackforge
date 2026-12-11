@@ -32,18 +32,20 @@ export const spainCitizenshipGallery = [
   "/projects/spain-citizenship-2027/settings.png",
 ] as const;
 
-/** UI frames traced from Belti-Ai Plan HTML + live React (tokens, rail, chat). */
+/** UI frames from Belti-Ai Plan HTML + live React (ArrivalsTable, NewArrival, ConfirmCard). */
 export const beltiAiGallery = [
   "/projects/belti-ai/cover.svg",
+  "/projects/belti-ai/new-arrival.svg",
+  "/projects/belti-ai/arrivals.svg",
   "/projects/belti-ai/ai-chat-demo.svg",
   "/projects/belti-ai/ai-integration-demo.svg",
 ] as const;
 
 export const beltiAiStoryReels = [
   {
-    title: "Chat → Approve → Done",
+    title: "Chat → Approve → Arrivals",
     caption:
-      "Ask Claude to create a Lahore arrival (20 bilties · karya 300 · 4pm). AI shows the JSON with Reject / Approve. After Approve: Record saved.",
+      "Ask Claude to create a Lahore arrival (20 bilties · karya 300). ConfirmCard shows the real create_arrival summary + Details JSON with Reject / Approve. After Approve, Arrivals lists A-0249.",
     src: "/projects/belti-ai/ai-chat-demo.svg",
   },
   {

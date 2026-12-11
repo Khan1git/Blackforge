@@ -1,0 +1,181 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 800" role="img" aria-label="BiltyDesk New truck arrival">
+
+  <rect width="1280" height="800" fill="#F4F5F7"/>
+  <rect width="1280" height="36" fill="#E6E8EC"/>
+  <text x="14" y="23" fill="#1A1D23" font-family="'IBM Plex Sans', 'Segoe UI', sans-serif" font-size="12" font-weight="600">BiltyDesk  ·  New Arrival</text>
+  <g fill="none" stroke="#444B57" stroke-width="1.6" stroke-linecap="round">
+    <path d="M1186 18h14"/><rect x="1212" y="11" width="12" height="12"/><path d="M1244 11l12 12M1256 11l-12 12"/>
+  </g>
+  <rect y="36" width="1280" height="28" fill="#EEF0F3" stroke="#D9DCE2"/>
+  <g fill="#444B57" font-family="'IBM Plex Sans', 'Segoe UI', sans-serif" font-size="12">
+    <text x="14" y="54">File</text><text x="52" y="54">Edit</text><text x="92" y="54">View</text>
+    <text x="138" y="54">Reports</text><text x="198" y="54">Tools</text><text x="246" y="54">Help</text>
+  </g>
+  <rect y="64" width="72" height="710" fill="#FFFFFF" stroke="#D9DCE2"/>
+  
+      
+      <text x="36" y="104" text-anchor="middle" fill="#444B57" font-family="'IBM Plex Sans', 'Segoe UI', sans-serif" font-size="9.5">Dashboard</text>
+      <rect x="5" y="130" width="62" height="48" rx="8" fill="#D9F0E8"/>
+      <text x="36" y="160" text-anchor="middle" fill="#0B5E48" font-family="'IBM Plex Sans', 'Segoe UI', sans-serif" font-size="9.5">New Arrival</text>
+      
+      <text x="36" y="216" text-anchor="middle" fill="#444B57" font-family="'IBM Plex Sans', 'Segoe UI', sans-serif" font-size="9.5">Arrivals</text>
+      
+      <text x="36" y="272" text-anchor="middle" fill="#444B57" font-family="'IBM Plex Sans', 'Segoe UI', sans-serif" font-size="9.5">New Memo</text>
+      
+      <text x="36" y="328" text-anchor="middle" fill="#444B57" font-family="'IBM Plex Sans', 'Segoe UI', sans-serif" font-size="9.5">Memos</text>
+      
+      <text x="36" y="384" text-anchor="middle" fill="#444B57" font-family="'IBM Plex Sans', 'Segoe UI', sans-serif" font-size="9.5">New Dispatch</text>
+      
+      <text x="36" y="440" text-anchor="middle" fill="#444B57" font-family="'IBM Plex Sans', 'Segoe UI', sans-serif" font-size="9.5">Dispatches</text>
+      
+      <text x="36" y="496" text-anchor="middle" fill="#444B57" font-family="'IBM Plex Sans', 'Segoe UI', sans-serif" font-size="9.5">Booking</text>
+  <rect x="5" y="660" width="62" height="48" rx="8" fill="#D9F0E8"/>
+  <g fill="none" stroke="#0B5E48" stroke-width="1.6"><path d="M24 674h20a6 6 0 010 12H28l-6 5v-5a8 8 0 01-4-7 8 8 0 016-5z"/></g>
+  <text x="36" y="702" text-anchor="middle" fill="#0B5E48" font-family="'IBM Plex Sans', 'Segoe UI', sans-serif" font-size="9.5">AI Chat</text>
+  <text x="36" y="748" text-anchor="middle" fill="#444B57" font-family="'IBM Plex Sans', 'Segoe UI', sans-serif" font-size="9.5">Settings</text>
+  <rect y="774" width="1280" height="26" fill="#1A1D23"/>
+  <g fill="#D8DBE0" font-family="'IBM Plex Sans', 'Segoe UI', sans-serif" font-size="11.5">
+    <text x="14" y="791">Database saved</text>
+    <text x="160" y="791">Backup: today 09:12</text>
+    <text x="320" y="791">v1.0.0</text>
+  </g>
+
+  <!-- ArrivalSidebar 310px — labels from en.newArrival -->
+  <rect x="72" y="64" width="310" height="710" fill="#FFFFFF" stroke="#D9DCE2"/>
+  <text x="92" y="96" fill="#5F6672" font-family="'IBM Plex Sans', 'Segoe UI', sans-serif" font-size="10.5" font-weight="600" letter-spacing="0.09em">TRUCK</text>
+  <text x="92" y="126" fill="#444B57" font-family="'IBM Plex Sans', 'Segoe UI', sans-serif" font-size="11.5">Truck name / number</text>
+  <rect x="92" y="134" width="270" height="34" rx="5" fill="#fff" stroke="#C5C9D1"/>
+  <text x="102" y="156" fill="#1A1D23" font-family="'IBM Plex Sans', 'Segoe UI', sans-serif" font-size="13.5">TRK-4821</text>
+  <text x="92" y="196" fill="#444B57" font-family="'IBM Plex Sans', 'Segoe UI', sans-serif" font-size="11.5">Arrival date</text>
+  <rect x="92" y="204" width="270" height="34" rx="5" fill="#fff" stroke="#C5C9D1"/>
+  <text x="102" y="226" fill="#1A1D23" font-family="'IBM Plex Mono', Consolas, monospace" font-size="13.5">2026-11-29</text>
+  <text x="92" y="266" fill="#444B57" font-family="'IBM Plex Sans', 'Segoe UI', sans-serif" font-size="11.5">Adda Name / Location Name</text>
+  <rect x="92" y="274" width="270" height="34" rx="5" fill="#fff" stroke="#C5C9D1"/>
+  <text x="102" y="296" fill="#1A1D23" font-family="'IBM Plex Sans', 'Segoe UI', sans-serif" font-size="13.5">Karachi</text>
+  <text x="92" y="336" fill="#444B57" font-family="'IBM Plex Sans', 'Segoe UI', sans-serif" font-size="11.5">Notes (optional)</text>
+  <rect x="92" y="344" width="270" height="34" rx="5" fill="#fff" stroke="#C5C9D1"/>
+
+  <rect x="92" y="520" width="270" height="100" rx="7" fill="#F4F5F7" stroke="#D9DCE2"/>
+  <text x="106" y="548" fill="#1A1D23" font-family="'IBM Plex Sans', 'Segoe UI', sans-serif" font-size="13">Bilties</text>
+  <text x="340" y="548" text-anchor="end" fill="#1A1D23" font-family="'IBM Plex Mono', Consolas, monospace" font-size="13" font-weight="700">18</text>
+  <text x="106" y="576" fill="#1A1D23" font-family="'IBM Plex Sans', 'Segoe UI', sans-serif" font-size="13">Total quantity</text>
+  <text x="340" y="576" text-anchor="end" fill="#1A1D23" font-family="'IBM Plex Mono', Consolas, monospace" font-size="13" font-weight="700">263</text>
+  <text x="106" y="604" fill="#1A1D23" font-family="'IBM Plex Sans', 'Segoe UI', sans-serif" font-size="13">Total karaya</text>
+  <text x="340" y="604" text-anchor="end" fill="#1A1D23" font-family="'IBM Plex Mono', Consolas, monospace" font-size="13" font-weight="700">Rs. 142,300</text>
+
+  <rect x="92" y="640" width="270" height="44" rx="5" fill="#0F7B5F"/>
+  <text x="227" y="668" text-anchor="middle" fill="#fff" font-family="'IBM Plex Sans', 'Segoe UI', sans-serif" font-size="14" font-weight="600">Save arrival</text>
+  <rect x="92" y="694" width="270" height="34" rx="5" fill="#fff" stroke="#C5C9D1"/>
+  <text x="227" y="716" text-anchor="middle" fill="#1A1D23" font-family="'IBM Plex Sans', 'Segoe UI', sans-serif" font-size="13" font-weight="600">Clear all</text>
+
+  <!-- Main pane — New truck arrival + BiltyTable -->
+  <text x="410" y="100" fill="#1A1D23" font-family="'IBM Plex Sans', 'Segoe UI', sans-serif" font-size="20" font-weight="600">New truck arrival</text>
+  <rect x="1040" y="80" width="200" height="26" rx="99" fill="#FCEFD2"/>
+  <text x="1140" y="98" text-anchor="middle" fill="#6B4300" font-family="'IBM Plex Sans', 'Segoe UI', sans-serif" font-size="11.5" font-weight="600">Not saved · 18 bilties added</text>
+  <text x="410" y="128" fill="#5F6672" font-family="'IBM Plex Sans', 'Segoe UI', sans-serif" font-size="13">Type in the green row, press Enter to move across and Ctrl+Enter to add. Nothing is stored until you press Save.</text>
+
+  <rect x="400" y="148" width="860" height="580" rx="7" fill="#fff" stroke="#D9DCE2"/>
+  <rect x="400" y="148" width="860" height="32" fill="#EEF0F3"/>
+  <g fill="#444B57" font-family="'IBM Plex Sans', 'Segoe UI', sans-serif" font-size="11" font-weight="600" letter-spacing="0.06em">
+    <text x="412" y="170">#</text>
+    <text x="450" y="170">ITEMS</text>
+    <text x="700" y="170">QTY</text>
+    <text x="770" y="170">KARAYA</text>
+    <text x="880" y="170">OWNER</text>
+    <text x="1060" y="170">PHONE</text>
+  </g>
+  <!-- green entry row -->
+  <rect x="400" y="180" width="860" height="58" fill="#E7F4EF" stroke="#BFE3D6"/>
+  <path d="M400 180h860" stroke="#0F7B5F" stroke-width="2"/>
+  <text x="412" y="214" fill="#0B5E48" font-family="'IBM Plex Mono', Consolas, monospace" font-size="13" font-weight="600">+</text>
+  <rect x="450" y="194" width="220" height="30" rx="4" fill="#fff" stroke="#C5C9D1"/>
+  <text x="460" y="214" fill="#5F6672" font-family="'IBM Plex Sans', 'Segoe UI', sans-serif" font-size="12">Items</text>
+  <rect x="690" y="194" width="56" height="30" rx="4" fill="#fff" stroke="#C5C9D1"/>
+  <text x="708" y="214" fill="#5F6672" font-family="'IBM Plex Mono', Consolas, monospace" font-size="12">0</text>
+  <rect x="760" y="194" width="90" height="30" rx="4" fill="#fff" stroke="#C5C9D1"/>
+  <text x="790" y="214" fill="#5F6672" font-family="'IBM Plex Mono', Consolas, monospace" font-size="12">0</text>
+  <rect x="870" y="194" width="160" height="30" rx="4" fill="#fff" stroke="#C5C9D1"/>
+  <text x="880" y="214" fill="#5F6672" font-family="'IBM Plex Sans', 'Segoe UI', sans-serif" font-size="12">Owner name</text>
+  <rect x="1048" y="194" width="130" height="30" rx="4" fill="#fff" stroke="#C5C9D1"/>
+  <text x="1058" y="214" fill="#5F6672" font-family="'IBM Plex Mono', Consolas, monospace" font-size="12">03xx-xxxxxxx</text>
+  <rect x="1190" y="194" width="54" height="30" rx="5" fill="#0F7B5F"/>
+  <text x="1217" y="214" text-anchor="middle" fill="#fff" font-family="'IBM Plex Sans', 'Segoe UI', sans-serif" font-size="12" font-weight="600">Add</text>
+  
+      <text x="412" y="290" fill="#5F6672" font-family="'IBM Plex Mono', Consolas, monospace" font-size="12">1</text>
+      <text x="450" y="290" fill="#1A1D23" font-family="'IBM Plex Sans', 'Segoe UI', sans-serif" font-size="12">Cloth bales</text>
+      <text x="700" y="290" fill="#1A1D23" font-family="'IBM Plex Mono', Consolas, monospace" font-size="12">12</text>
+      <text x="770" y="290" fill="#1A1D23" font-family="'IBM Plex Mono', Consolas, monospace" font-size="12">8,000</text>
+      <text x="880" y="290" fill="#1A1D23" font-family="'IBM Plex Sans', 'Segoe UI', sans-serif" font-size="12">Haji Rehmat Ullah</text>
+      <text x="1060" y="290" fill="#1A1D23" font-family="'IBM Plex Mono', Consolas, monospace" font-size="12">0300-5550101</text>
+      <text x="1180" y="290" fill="#0B5E48" font-family="'IBM Plex Sans', 'Segoe UI', sans-serif" font-size="12" font-weight="600">Edit</text>
+      <text x="1220" y="290" fill="#8A1C1C" font-family="'IBM Plex Sans', 'Segoe UI', sans-serif" font-size="12" font-weight="600">Remove</text>
+      <path d="M400 302h860" stroke="#E6E8EC"/>
+      <text x="412" y="324" fill="#5F6672" font-family="'IBM Plex Mono', Consolas, monospace" font-size="12">2</text>
+      <text x="450" y="324" fill="#1A1D23" font-family="'IBM Plex Sans', 'Segoe UI', sans-serif" font-size="12">Steel utensils (cartons)</text>
+      <text x="700" y="324" fill="#1A1D23" font-family="'IBM Plex Mono', Consolas, monospace" font-size="12">20</text>
+      <text x="770" y="324" fill="#1A1D23" font-family="'IBM Plex Mono', Consolas, monospace" font-size="12">12,500</text>
+      <text x="880" y="324" fill="#1A1D23" font-family="'IBM Plex Sans', 'Segoe UI', sans-serif" font-size="12">Al-Noor Traders</text>
+      <text x="1060" y="324" fill="#1A1D23" font-family="'IBM Plex Mono', Consolas, monospace" font-size="12">0312-5550177</text>
+      <text x="1180" y="324" fill="#0B5E48" font-family="'IBM Plex Sans', 'Segoe UI', sans-serif" font-size="12" font-weight="600">Edit</text>
+      <text x="1220" y="324" fill="#8A1C1C" font-family="'IBM Plex Sans', 'Segoe UI', sans-serif" font-size="12" font-weight="600">Remove</text>
+      <path d="M400 336h860" stroke="#E6E8EC"/>
+      <text x="412" y="358" fill="#5F6672" font-family="'IBM Plex Mono', Consolas, monospace" font-size="12">3</text>
+      <text x="450" y="358" fill="#1A1D23" font-family="'IBM Plex Sans', 'Segoe UI', sans-serif" font-size="12">Mobile accessories</text>
+      <text x="700" y="358" fill="#1A1D23" font-family="'IBM Plex Mono', Consolas, monospace" font-size="12">6</text>
+      <text x="770" y="358" fill="#1A1D23" font-family="'IBM Plex Mono', Consolas, monospace" font-size="12">4,500</text>
+      <text x="880" y="358" fill="#1A1D23" font-family="'IBM Plex Sans', 'Segoe UI', sans-serif" font-size="12">Gul Khan</text>
+      <text x="1060" y="358" fill="#1A1D23" font-family="'IBM Plex Mono', Consolas, monospace" font-size="12">0333-5550144</text>
+      <text x="1180" y="358" fill="#0B5E48" font-family="'IBM Plex Sans', 'Segoe UI', sans-serif" font-size="12" font-weight="600">Edit</text>
+      <text x="1220" y="358" fill="#8A1C1C" font-family="'IBM Plex Sans', 'Segoe UI', sans-serif" font-size="12" font-weight="600">Remove</text>
+      <path d="M400 370h860" stroke="#E6E8EC"/>
+      <text x="412" y="392" fill="#5F6672" font-family="'IBM Plex Mono', Consolas, monospace" font-size="12">4</text>
+      <text x="450" y="392" fill="#1A1D23" font-family="'IBM Plex Sans', 'Segoe UI', sans-serif" font-size="12">Rice bags</text>
+      <text x="700" y="392" fill="#1A1D23" font-family="'IBM Plex Mono', Consolas, monospace" font-size="12">18</text>
+      <text x="770" y="392" fill="#1A1D23" font-family="'IBM Plex Mono', Consolas, monospace" font-size="12">11,000</text>
+      <text x="880" y="392" fill="#1A1D23" font-family="'IBM Plex Sans', 'Segoe UI', sans-serif" font-size="12">Shah Brothers</text>
+      <text x="1060" y="392" fill="#1A1D23" font-family="'IBM Plex Mono', Consolas, monospace" font-size="12">0345-5550162</text>
+      <text x="1180" y="392" fill="#0B5E48" font-family="'IBM Plex Sans', 'Segoe UI', sans-serif" font-size="12" font-weight="600">Edit</text>
+      <text x="1220" y="392" fill="#8A1C1C" font-family="'IBM Plex Sans', 'Segoe UI', sans-serif" font-size="12" font-weight="600">Remove</text>
+      <path d="M400 404h860" stroke="#E6E8EC"/>
+      <text x="412" y="426" fill="#5F6672" font-family="'IBM Plex Mono', Consolas, monospace" font-size="12">5</text>
+      <text x="450" y="426" fill="#1A1D23" font-family="'IBM Plex Sans', 'Segoe UI', sans-serif" font-size="12">Spare parts</text>
+      <text x="700" y="426" fill="#1A1D23" font-family="'IBM Plex Mono', Consolas, monospace" font-size="12">8</text>
+      <text x="770" y="426" fill="#1A1D23" font-family="'IBM Plex Mono', Consolas, monospace" font-size="12">5,500</text>
+      <text x="880" y="426" fill="#1A1D23" font-family="'IBM Plex Sans', 'Segoe UI', sans-serif" font-size="12">Tariq Autos</text>
+      <text x="1060" y="426" fill="#1A1D23" font-family="'IBM Plex Mono', Consolas, monospace" font-size="12">0321-5550119</text>
+      <text x="1180" y="426" fill="#0B5E48" font-family="'IBM Plex Sans', 'Segoe UI', sans-serif" font-size="12" font-weight="600">Edit</text>
+      <text x="1220" y="426" fill="#8A1C1C" font-family="'IBM Plex Sans', 'Segoe UI', sans-serif" font-size="12" font-weight="600">Remove</text>
+      <path d="M400 438h860" stroke="#E6E8EC"/>
+      <text x="412" y="460" fill="#5F6672" font-family="'IBM Plex Mono', Consolas, monospace" font-size="12">6</text>
+      <text x="450" y="460" fill="#1A1D23" font-family="'IBM Plex Sans', 'Segoe UI', sans-serif" font-size="12">Plastic chairs</text>
+      <text x="700" y="460" fill="#1A1D23" font-family="'IBM Plex Mono', Consolas, monospace" font-size="12">30</text>
+      <text x="770" y="460" fill="#1A1D23" font-family="'IBM Plex Mono', Consolas, monospace" font-size="12">9,000</text>
+      <text x="880" y="460" fill="#1A1D23" font-family="'IBM Plex Sans', 'Segoe UI', sans-serif" font-size="12">Mian Furniture</text>
+      <text x="1060" y="460" fill="#1A1D23" font-family="'IBM Plex Mono', Consolas, monospace" font-size="12">0300-5550123</text>
+      <text x="1180" y="460" fill="#0B5E48" font-family="'IBM Plex Sans', 'Segoe UI', sans-serif" font-size="12" font-weight="600">Edit</text>
+      <text x="1220" y="460" fill="#8A1C1C" font-family="'IBM Plex Sans', 'Segoe UI', sans-serif" font-size="12" font-weight="600">Remove</text>
+      <path d="M400 472h860" stroke="#E6E8EC"/>
+      <text x="412" y="494" fill="#5F6672" font-family="'IBM Plex Mono', Consolas, monospace" font-size="12">7</text>
+      <text x="450" y="494" fill="#1A1D23" font-family="'IBM Plex Sans', 'Segoe UI', sans-serif" font-size="12">Tea cartons</text>
+      <text x="700" y="494" fill="#1A1D23" font-family="'IBM Plex Mono', Consolas, monospace" font-size="12">14</text>
+      <text x="770" y="494" fill="#1A1D23" font-family="'IBM Plex Mono', Consolas, monospace" font-size="12">7,500</text>
+      <text x="880" y="494" fill="#1A1D23" font-family="'IBM Plex Sans', 'Segoe UI', sans-serif" font-size="12">Khyber Tea House</text>
+      <text x="1060" y="494" fill="#1A1D23" font-family="'IBM Plex Mono', Consolas, monospace" font-size="12">0321-5550188</text>
+      <text x="1180" y="494" fill="#0B5E48" font-family="'IBM Plex Sans', 'Segoe UI', sans-serif" font-size="12" font-weight="600">Edit</text>
+      <text x="1220" y="494" fill="#8A1C1C" font-family="'IBM Plex Sans', 'Segoe UI', sans-serif" font-size="12" font-weight="600">Remove</text>
+      <path d="M400 506h860" stroke="#E6E8EC"/>
+      <text x="412" y="528" fill="#5F6672" font-family="'IBM Plex Mono', Consolas, monospace" font-size="12">8</text>
+      <text x="450" y="528" fill="#1A1D23" font-family="'IBM Plex Sans', 'Segoe UI', sans-serif" font-size="12">Garments</text>
+      <text x="700" y="528" fill="#1A1D23" font-family="'IBM Plex Mono', Consolas, monospace" font-size="12">22</text>
+      <text x="770" y="528" fill="#1A1D23" font-family="'IBM Plex Mono', Consolas, monospace" font-size="12">10,500</text>
+      <text x="880" y="528" fill="#1A1D23" font-family="'IBM Plex Sans', 'Segoe UI', sans-serif" font-size="12">Zeb Garments</text>
+      <text x="1060" y="528" fill="#1A1D23" font-family="'IBM Plex Mono', Consolas, monospace" font-size="12">0333-5550155</text>
+      <text x="1180" y="528" fill="#0B5E48" font-family="'IBM Plex Sans', 'Segoe UI', sans-serif" font-size="12" font-weight="600">Edit</text>
+      <text x="1220" y="528" fill="#8A1C1C" font-family="'IBM Plex Sans', 'Segoe UI', sans-serif" font-size="12" font-weight="600">Remove</text>
+      <path d="M400 540h860" stroke="#E6E8EC"/>
+  <rect x="400" y="686" width="860" height="42" fill="#E3E7EC"/>
+  <path d="M400 686h860" stroke="#1A1D23" stroke-width="2"/>
+  <text x="412" y="712" fill="#1A1D23" font-family="'IBM Plex Sans', 'Segoe UI', sans-serif" font-size="13" font-weight="600">TOTAL  ·  18 bilties</text>
+  <text x="700" y="712" fill="#1A1D23" font-family="'IBM Plex Mono', Consolas, monospace" font-size="13" font-weight="600">263</text>
+  <text x="770" y="712" fill="#1A1D23" font-family="'IBM Plex Mono', Consolas, monospace" font-size="13" font-weight="600">142,300</text>
+</svg>
