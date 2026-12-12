@@ -186,12 +186,12 @@ for (const b of brands) {
   console.log("wrote", b.dir);
 }
 
-// FloCafe POS + KDS from app tokens (#3C241B)
+// ZamaCafe POS + KDS from app tokens (#3C241B)
 const floCover = `<?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 800" role="img" aria-label="FloCafe POS UI">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 800" role="img" aria-label="ZamaCafe POS UI">
   <rect width="1280" height="800" fill="#F7F4F1"/>
   <rect width="220" height="800" fill="#3C241B"/>
-  <text x="28" y="48" fill="#F3EBE4" font-family="Segoe UI,sans-serif" font-size="18" font-weight="700">FloCafe</text>
+  <text x="28" y="48" fill="#F3EBE4" font-family="Segoe UI,sans-serif" font-size="18" font-weight="700">ZamaCafe</text>
   <g fill="#F3EBE4" font-family="Segoe UI,sans-serif" font-size="13">
     <rect x="16" y="80" width="188" height="40" rx="8" fill="#F3EBE4"/><text x="36" y="105" fill="#3C241B" font-weight="700">POS</text>
     <text x="36" y="160">Orders</text>
@@ -228,7 +228,7 @@ const floCover = `<?xml version="1.0" encoding="UTF-8"?>
 </svg>`;
 
 const floKds = `<?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" role="img" aria-label="FloCafe KDS UI">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" role="img" aria-label="ZamaCafe KDS UI">
   <rect width="1280" height="720" fill="#1A1410"/>
   <text x="40" y="48" fill="#F3EBE4" font-family="Segoe UI,sans-serif" font-size="22" font-weight="700">Kitchen Display</text>
   <text x="40" y="76" fill="#A89080" font-family="Segoe UI,sans-serif" font-size="13">Station · Hot bar · Live tickets</text>
@@ -250,7 +250,7 @@ const floKds = `<?xml version="1.0" encoding="UTF-8"?>
     .join("")}
 </svg>`;
 
-fs.mkdirSync(path.join(root, "flo-cafe"), { recursive: true });
-fs.writeFileSync(path.join(root, "flo-cafe/cover.svg"), floCover);
-fs.writeFileSync(path.join(root, "flo-cafe/kds.svg"), floKds);
-console.log("wrote flo-cafe");
+fs.mkdirSync(path.join(root, "zama-cafe"), { recursive: true });
+fs.writeFileSync(path.join(root, "zama-cafe/cover.svg"), floCover);
+fs.writeFileSync(path.join(root, "zama-cafe/kds.svg"), floKds);
+console.log("wrote zama-cafe");

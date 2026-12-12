@@ -21,7 +21,7 @@ export const projectImages = {
   howardBeachNews: "/projects/howard-beach-news/cover.svg",
   spainCitizenship2027: "/projects/spain-citizenship-2027/home.jpg",
   beltiAi: "/projects/belti-ai/cover.svg",
-  floCafe: "/projects/flo-cafe/cover.svg",
+  zamaCafe: "/projects/zama-cafe/cover.svg",
 };
 
 export const spainCitizenshipGallery = [
@@ -50,9 +50,9 @@ export const beltiAiStoryReels = [
   },
 ] as const;
 
-export const floCafeGallery = [
-  "/projects/flo-cafe/cover.svg",
-  "/projects/flo-cafe/kds.svg",
+export const zamaCafeGallery = [
+  "/projects/zama-cafe/cover.svg",
+  "/projects/zama-cafe/kds.svg",
 ] as const;
 
 export const menuMateGallery = [

@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 800" role="img" aria-label="FloCafe POS UI">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 800" role="img" aria-label="ZamaCafe POS UI">
   <rect width="1280" height="800" fill="#F7F4F1"/>
   <rect width="220" height="800" fill="#3C241B"/>
-  <text x="28" y="48" fill="#F3EBE4" font-family="Segoe UI,sans-serif" font-size="18" font-weight="700">FloCafe</text>
+  <text x="28" y="48" fill="#F3EBE4" font-family="Segoe UI,sans-serif" font-size="18" font-weight="700">ZamaCafe</text>
   <g fill="#F3EBE4" font-family="Segoe UI,sans-serif" font-size="13">
     <rect x="16" y="80" width="188" height="40" rx="8" fill="#F3EBE4"/><text x="36" y="105" fill="#3C241B" font-weight="700">POS</text>
     <text x="36" y="160">Orders</text>

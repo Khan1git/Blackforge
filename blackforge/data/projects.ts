@@ -6,7 +6,7 @@ import {
   centralParkNewsGallery,
   crossBayCurrentGallery,
   crossBayNewsGallery,
-  floCafeGallery,
+  zamaCafeGallery,
   howardBeachNewsGallery,
   menuMateGallery,
   projectImages,
@@ -57,17 +57,17 @@ export const projects: Project[] = [
     url: "https://github.com/Khan1git/Belti-Ai",
   },
   {
-    slug: "flo-cafe",
+    slug: "zama-cafe",
     index: "02",
-    title: "FloCafe: offline-first restaurant POS",
-    client: "FloCafe",
+    title: "ZamaCafe: offline-first restaurant POS",
+    client: "ZamaCafe",
     year: "2026",
     category: "desktop-apps",
     categoryLabel: "Desktop apps",
     sector: "Food and hospitality",
     location: "Worldwide",
-    image: projectImages.floCafe,
-    gallery: [...floCafeGallery],
+    image: projectImages.zamaCafe,
+    gallery: [...zamaCafeGallery],
     summary:
       "A free, offline-first restaurant POS with kitchen display, SQLite, thermal printing, and backup/restore — built to survive rush hour without the cloud.",
     challenge:
@@ -75,7 +75,7 @@ export const projects: Project[] = [
     approach:
       "We engineered an Electron POS around a local SQLite database, kitchen display stations, printer pipelines, migrations, and fail-closed backups — product reliability first, then polish.",
     result:
-      "FloCafe runs as a durable desk system: take orders offline, push to KDS, print, back up, and restore without depending on a fragile SaaS hop.",
+      "ZamaCafe runs as a durable desk system: take orders offline, push to KDS, print, back up, and restore without depending on a fragile SaaS hop.",
     tools: ["Electron", "React", "TypeScript", "SQLite", "Node"],
     services: [
       "Full-stack web development",

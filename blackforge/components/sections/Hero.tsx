@@ -249,7 +249,7 @@ export function Hero() {
                 </span>
                 Live stack
               </span>
-              <span>Belti · FloCafe · Newsrooms</span>
+              <span>Belti · ZamaCafe · Newsrooms</span>
               <span>Worldwide</span>
             </motion.div>
           </div>
