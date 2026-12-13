@@ -24,8 +24,8 @@ export function ProjectPlate({
   return (
     <div
       className={cn(
-        "relative flex aspect-[4/3] flex-col justify-between overflow-hidden border p-5 transition-colors duration-300 md:p-6",
-        large && "aspect-[16/10]",
+        "relative flex flex-col justify-between overflow-hidden border p-5 transition-colors duration-300 md:p-6",
+        large ? "aspect-[16/10]" : "aspect-[4/3]",
         tone,
         className,
       )}

@@ -10,42 +10,32 @@ export function CtaBand() {
   const reduceMotion = useReducedMotion();
 
   return (
-    <section className="relative border-t border-line bg-inverse text-inverse-foreground">
-      <div className="shell relative">
-        <div className="grid gap-10 py-20 md:py-28 lg:grid-cols-12 lg:items-end">
-          <div className="lg:col-span-8">
-            <p className="label text-inverse-foreground/55">Next</p>
-            <motion.h2
-              className="display display-lg mt-5 max-w-[15ch]"
-              initial={reduceMotion ? false : { opacity: 0, y: 16 }}
-              whileInView={{ opacity: 1, y: 0 }}
-              viewport={{ once: true, margin: "-12% 0px" }}
-              transition={{ duration: 0.55, ease }}
-            >
-              Have something that needs to work?
-            </motion.h2>
-          </div>
-          <div className="lg:col-span-4">
-            <motion.div
-              initial={reduceMotion ? false : { opacity: 0, y: 16 }}
-              whileInView={{ opacity: 1, y: 0 }}
-              viewport={{ once: true, margin: "-12% 0px" }}
-              transition={{ duration: 0.55, delay: 0.08, ease }}
-            >
-              <p className="body-lg max-w-sm text-inverse-foreground/70">
-                Tell us what you are trying to build. We will tell you how we
-                would approach it, what it would take, and whether we are the
-                right team.
-              </p>
-              <ButtonLink href="/contact" variant="inverse" className="mt-8">
-                Start a conversation
-              </ButtonLink>
-              <p className="label mt-5 text-inverse-foreground/50">
-                Replies within {site.responseTime}
-              </p>
-            </motion.div>
-          </div>
-        </div>
+    <section className="border-t border-line bg-inverse text-inverse-foreground">
+      <div className="shell flex flex-col gap-8 py-16 md:flex-row md:items-end md:justify-between md:py-20">
+        <motion.h2
+          className="max-w-[12ch] font-display text-[clamp(2rem,4.5vw,3.5rem)] font-semibold leading-[1.05] tracking-[-0.04em]"
+          initial={reduceMotion ? false : { opacity: 0, y: 12 }}
+          whileInView={{ opacity: 1, y: 0 }}
+          viewport={{ once: true, margin: "-12% 0px" }}
+          transition={{ duration: 0.5, ease }}
+        >
+          Have something that needs to work?
+        </motion.h2>
+
+        <motion.div
+          className="shrink-0"
+          initial={reduceMotion ? false : { opacity: 0, y: 12 }}
+          whileInView={{ opacity: 1, y: 0 }}
+          viewport={{ once: true, margin: "-12% 0px" }}
+          transition={{ duration: 0.5, delay: 0.06, ease }}
+        >
+          <ButtonLink href="/contact" variant="inverse">
+            Start a conversation
+          </ButtonLink>
+          <p className="label mt-4 text-inverse-foreground/50">
+            Replies within {site.responseTime}
+          </p>
+        </motion.div>
       </div>
     </section>
   );
