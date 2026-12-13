@@ -59,7 +59,7 @@ export const projects: Project[] = [
   {
     slug: "zama-cafe",
     index: "02",
-    title: "ZamaCafe: offline-first restaurant POS",
+    title: "ZamaCafe: café POS with live KDS",
     client: "ZamaCafe",
     year: "2026",
     category: "desktop-apps",
@@ -69,13 +69,13 @@ export const projects: Project[] = [
     image: projectImages.zamaCafe,
     gallery: [...zamaCafeGallery],
     summary:
-      "A free, offline-first restaurant POS with kitchen display, SQLite, thermal printing, and backup/restore — built to survive rush hour without the cloud.",
+      "Restaurant POS with product grid, dine-in / takeaway cart, Hold + Place Order, and a Kitchen Display kanban (Waiting → Preparing → Ready → Delivered).",
     challenge:
-      "Busy cafés cannot freeze when the network drops. They need orders, KDS, receipts, and staff flows that stay reliable on a local machine.",
+      "Cafés need counter and kitchen in sync — orders, modifiers, tables, and ticket status — without depending on a fragile cloud hop during rush.",
     approach:
-      "We engineered an Electron POS around a local SQLite database, kitchen display stations, printer pipelines, migrations, and fail-closed backups — product reliability first, then polish.",
+      "Local-first Electron stack: POS (/pos) with CartPanel order types and Place Order, plus KDS Kanban statuses matching the live kitchen board.",
     result:
-      "ZamaCafe runs as a durable desk system: take orders offline, push to KDS, print, back up, and restore without depending on a fragile SaaS hop.",
+      "Counter places the ticket; kitchen advances it with Mark as Preparing / Ready / Delivered. Same brown brand tokens as the running desk.",
     tools: ["Electron", "React", "TypeScript", "SQLite", "Node"],
     services: [
       "Full-stack web development",
@@ -83,9 +83,9 @@ export const projects: Project[] = [
       "Hardware and IT support",
     ],
     metrics: [
-      { value: "Offline", label: "Works without cloud" },
-      { value: "KDS", label: "Kitchen display ready" },
-      { value: "SQLite", label: "Local source of truth" },
+      { value: "POS", label: "Place Order desk" },
+      { value: "KDS", label: "Kanban kitchen" },
+      { value: "Local", label: "Offline-capable" },
     ],
     featured: true,
   },
