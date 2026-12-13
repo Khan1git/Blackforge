@@ -16,7 +16,7 @@ import {
 export const projects: Project[] = [
   {
     slug: "belti-ai",
-    index: "01",
+    index: "02",
     title: "Belti-Ai: a logistics desk you can talk to",
     client: "Belti-Ai / BiltyDesk",
     year: "2026",
@@ -287,7 +287,7 @@ export const projects: Project[] = [
   },
   {
     slug: "spain-citizenship-2027",
-    index: "09",
+    index: "01",
     title: "Spain citizenship 2027: offline CCSE study on your phone",
     client: "Spain citizenship 2027",
     year: "2026",
@@ -328,7 +328,19 @@ export const projects: Project[] = [
   },
 ];
 
-export const featuredProjects = projects.filter((project) => project.featured);
+/** Home / featured order — Spain citizenship leads as the flagship product. */
+const featuredOrder = [
+  "spain-citizenship-2027",
+  "belti-ai",
+  "zama-cafe",
+  "menumate",
+  "central-park-news",
+  "cross-bay-current",
+] as const;
+
+export const featuredProjects = featuredOrder
+  .map((slug) => projects.find((project) => project.slug === slug))
+  .filter((project): project is Project => Boolean(project));
 
 export function getProject(slug: string): Project | undefined {
   return projects.find((project) => project.slug === slug);
