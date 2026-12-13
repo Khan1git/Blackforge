@@ -6,7 +6,7 @@ import {
   centralParkNewsGallery,
   crossBayCurrentGallery,
   crossBayNewsGallery,
-  floCafeGallery,
+  zamaCafeGallery,
   howardBeachNewsGallery,
   menuMateGallery,
   projectImages,
@@ -32,15 +32,15 @@ export const projects: Project[] = [
     challenge:
       "Freight desks drown in repetitive lookups and form entry. Operators want speed without giving an AI unchecked write access to live bilty, memo, and dispatch data.",
     approach:
-      "We built Belti-Ai as a local-first Electron app with a supervised OpenRouter agent: typed tools for search and create flows, a confirm step before writes, and a chat UI operators already understand. The agent plans; the desk still owns the data.",
+      "We built Belti-Ai as a local-first Electron app with a supervised Claude agent: typed tools for search and create flows, ConfirmCard before writes, and a chat UI operators already understand. The agent plans; the desk still owns the data.",
     result:
-      "Clients can see the loop in seconds: ask → tool call → confirm → work saved. The assistant is useful because it acts inside the product, not beside it.",
+      "Clients can see the loop in seconds: ask → ConfirmCard → Approve → record on Arrivals. The assistant acts inside the product, not beside it.",
     tools: [
       "Electron",
       "React",
       "TypeScript",
       "SQLite",
-      "OpenRouter",
+      "Claude",
       "Vite",
     ],
     services: [
@@ -57,25 +57,25 @@ export const projects: Project[] = [
     url: "https://github.com/Khan1git/Belti-Ai",
   },
   {
-    slug: "flo-cafe",
+    slug: "zama-cafe",
     index: "02",
-    title: "FloCafe: offline-first restaurant POS",
-    client: "FloCafe",
+    title: "ZamaCafe: café POS with live KDS",
+    client: "ZamaCafe",
     year: "2026",
     category: "desktop-apps",
     categoryLabel: "Desktop apps",
     sector: "Food and hospitality",
     location: "Worldwide",
-    image: projectImages.floCafe,
-    gallery: [...floCafeGallery],
+    image: projectImages.zamaCafe,
+    gallery: [...zamaCafeGallery],
     summary:
-      "A free, offline-first restaurant POS with kitchen display, SQLite, thermal printing, and backup/restore — built to survive rush hour without the cloud.",
+      "Restaurant POS with product grid, dine-in / takeaway cart, Hold + Place Order, and a Kitchen Display kanban (Waiting → Preparing → Ready → Delivered).",
     challenge:
-      "Busy cafés cannot freeze when the network drops. They need orders, KDS, receipts, and staff flows that stay reliable on a local machine.",
+      "Cafés need counter and kitchen in sync — orders, modifiers, tables, and ticket status — without depending on a fragile cloud hop during rush.",
     approach:
-      "We engineered an Electron POS around a local SQLite database, kitchen display stations, printer pipelines, migrations, and fail-closed backups — product reliability first, then polish.",
+      "Local-first Electron stack: POS (/pos) with CartPanel order types and Place Order, plus KDS Kanban statuses matching the live kitchen board.",
     result:
-      "FloCafe runs as a durable desk system: take orders offline, push to KDS, print, back up, and restore without depending on a fragile SaaS hop.",
+      "Counter places the ticket; kitchen advances it with Mark as Preparing / Ready / Delivered. Same brown brand tokens as the running desk.",
     tools: ["Electron", "React", "TypeScript", "SQLite", "Node"],
     services: [
       "Full-stack web development",
@@ -83,9 +83,9 @@ export const projects: Project[] = [
       "Hardware and IT support",
     ],
     metrics: [
-      { value: "Offline", label: "Works without cloud" },
-      { value: "KDS", label: "Kitchen display ready" },
-      { value: "SQLite", label: "Local source of truth" },
+      { value: "POS", label: "Place Order desk" },
+      { value: "KDS", label: "Kanban kitchen" },
+      { value: "Local", label: "Offline-capable" },
     ],
     featured: true,
   },

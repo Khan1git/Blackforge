@@ -32,34 +32,34 @@
   </g>
   <text x="36" y="120" text-anchor="middle" fill="#0B5E48" font-family="'IBM Plex Sans', sans-serif" font-size="9.5">Dashboard</text>
 
-  <g fill="#444B57" font-family="'IBM Plex Sans', sans-serif" font-size="9.5" text-anchor="middle">
-    <text x="36" y="176">Arrival</text>
+  <g fill="#444B57" font-family="'IBM Plex Sans', sans-serif" font-size="9" text-anchor="middle">
+    <text x="36" y="168"><tspan x="36" dy="0">New</tspan><tspan x="36" dy="11">Arrival</tspan></text>
     <text x="36" y="232">Arrivals</text>
-    <text x="36" y="288">Memo</text>
+    <text x="36" y="278"><tspan x="36" dy="0">New</tspan><tspan x="36" dy="11">Memo</tspan></text>
     <text x="36" y="344">Memos</text>
-    <text x="36" y="400">Dispatch</text>
-    <text x="36" y="456">List</text>
+    <text x="36" y="390"><tspan x="36" dy="0">New</tspan><tspan x="36" dy="11">Dispatch</tspan></text>
+    <text x="36" y="456">Dispatches</text>
     <text x="36" y="512">Booking</text>
   </g>
   <!-- rail icons (simplified) -->
   <g fill="none" stroke="#444B57" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
-    <path d="M18 150h20v12H18zM38 154h8l5 4v4h-13"/>
+    <path d="M18 142h20v12H18zM38 146h8l5 4v4h-13"/>
     <path d="M20 206h24M20 214h24M20 222h16"/>
-    <path d="M22 258h20v22H22z"/>
+    <path d="M22 252h20v18H22z"/>
     <path d="M20 318h22v18H20zM17 324v18h18"/>
-    <path d="M18 374h28v14H18z"/>
+    <path d="M18 364h28v14H18z"/>
     <path d="M20 430h24M20 438h24"/>
     <rect x="22" y="482" width="24" height="16" rx="2"/>
   </g>
 
   <!-- AI Chat nav (accent) -->
-  <rect x="5" y="660" width="62" height="48" rx="8" fill="#D9F0E8"/>
-  <circle cx="48" cy="668" r="4" fill="#C24A3A"/>
-  <g fill="none" stroke="#0B5E48" stroke-width="1.6"><path d="M24 674h20a6 6 0 010 12H28l-6 5v-5a8 8 0 01-4-7 8 8 0 016-5z"/></g>
-  <text x="36" y="702" text-anchor="middle" fill="#0B5E48" font-family="'IBM Plex Sans', sans-serif" font-size="9.5">AI Chat</text>
+  <rect x="5" y="640" width="62" height="52" rx="8" fill="#D9F0E8"/>
+  <circle cx="48" cy="650" r="4" fill="#C24A3A"/>
+  <g fill="none" stroke="#0B5E48" stroke-width="1.6"><path d="M24 656h20a6 6 0 010 12H28l-6 5v-5a8 8 0 01-4-7 8 8 0 016-5z"/></g>
+  <text x="36" y="682" text-anchor="middle" fill="#0B5E48" font-family="'IBM Plex Sans', sans-serif" font-size="9">AI Chat</text>
 
   <!-- Settings -->
-  <text x="36" y="748" text-anchor="middle" fill="#444B57" font-family="'IBM Plex Sans', sans-serif" font-size="9.5">Settings</text>
+  <text x="36" y="730" text-anchor="middle" fill="#444B57" font-family="'IBM Plex Sans', sans-serif" font-size="9">Settings</text>
 
   <!-- main pane -->
   <text x="100" y="100" fill="#1A1D23" font-family="'IBM Plex Sans', sans-serif" font-size="20" font-weight="600">Dashboard</text>

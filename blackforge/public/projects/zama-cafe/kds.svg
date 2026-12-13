@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 820" role="img" aria-label="ZamaCafe Kitchen Display Kanban">
+  <rect width="1440" height="820" fill="#F4F4F5"/>
+
+  <!-- Header -->
+  <text x="40" y="48" fill="#18181B" font-family="ui-sans-serif, system-ui, sans-serif" font-size="24" font-weight="700">Kitchen Display</text>
+  <text x="40" y="74" fill="#71717A" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13">ZamaCafe · Chef station</text>
+
+  <circle cx="1180" cy="44" r="5" fill="#00CC61"/>
+  <text x="1194" y="49" fill="#3F3F46" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13">Live</text>
+  <rect x="1240" y="28" width="56" height="32" rx="8" fill="#FFFFFF" stroke="#E4E4E7"/>
+  <text x="1268" y="49" text-anchor="middle" fill="#52525B" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13">Tabs</text>
+  <rect x="1302" y="28" width="78" height="32" rx="8" fill="#3C241B"/>
+  <text x="1341" y="49" text-anchor="middle" fill="#F3EBE4" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13" font-weight="600">Kanban</text>
+
+  <!-- Columns -->
+  
+  <circle cx="42" cy="108" r="5" fill="#F59E0B"/>
+  <text x="56" y="113" fill="#18181B" font-family="ui-sans-serif, system-ui, sans-serif" font-size="15" font-weight="600">Waiting</text>
+  <text x="312" y="113" fill="#71717A" font-family="ui-monospace, SFMono-Regular, monospace" font-size="14">1</text>
+  
+  <rect x="32" y="140" width="312" height="200" rx="12" fill="#FFFFFF" stroke="#E4E4E7"/>
+  <text x="48" y="172" fill="#18181B" font-family="ui-monospace, SFMono-Regular, monospace" font-size="14" font-weight="700">#ORD-20261012-0002</text>
+  <text x="48" y="198" fill="#71717A" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12">Dine In · 00:16</text>
+  <rect x="48" y="218" width="280" height="36" rx="8" fill="#F4F4F5"/>
+          <text x="60" y="241" fill="#18181B" font-family="ui-sans-serif, system-ui, sans-serif" font-size="14">1× Almond Croissant</text><rect x="48" y="262" width="280" height="36" rx="8" fill="#F4F4F5"/>
+          <text x="60" y="285" fill="#18181B" font-family="ui-sans-serif, system-ui, sans-serif" font-size="14">1× Nitro Cold Brew</text>
+  <text x="48" y="326" fill="#3C241B" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12" font-weight="600">Mark as Preparing</text>
+  <circle cx="390" cy="108" r="5" fill="#3B82F6"/>
+  <text x="404" y="113" fill="#18181B" font-family="ui-sans-serif, system-ui, sans-serif" font-size="15" font-weight="600">Preparing</text>
+  <text x="660" y="113" fill="#71717A" font-family="ui-monospace, SFMono-Regular, monospace" font-size="14">1</text>
+  
+  <rect x="380" y="140" width="312" height="200" rx="12" fill="#FFFFFF" stroke="#E4E4E7"/>
+  <text x="396" y="172" fill="#18181B" font-family="ui-monospace, SFMono-Regular, monospace" font-size="14" font-weight="700">#ORD-20261012-0003</text>
+  <text x="396" y="198" fill="#71717A" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12">Takeaway · 00:09</text>
+  <rect x="396" y="218" width="280" height="36" rx="8" fill="#F4F4F5"/>
+          <text x="408" y="241" fill="#18181B" font-family="ui-sans-serif, system-ui, sans-serif" font-size="14">2× Flat White</text><rect x="396" y="262" width="280" height="36" rx="8" fill="#F4F4F5"/>
+          <text x="408" y="285" fill="#18181B" font-family="ui-sans-serif, system-ui, sans-serif" font-size="14">1× Blueberry Scone</text>
+  <text x="396" y="326" fill="#3C241B" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12" font-weight="600">Mark as Ready</text>
+  <circle cx="738" cy="108" r="5" fill="#15803D"/>
+  <text x="752" y="113" fill="#18181B" font-family="ui-sans-serif, system-ui, sans-serif" font-size="15" font-weight="600">Ready</text>
+  <text x="1008" y="113" fill="#71717A" font-family="ui-monospace, SFMono-Regular, monospace" font-size="14">1</text>
+  
+  <rect x="728" y="140" width="312" height="200" rx="12" fill="#FFFFFF" stroke="#E4E4E7"/>
+  <text x="744" y="172" fill="#18181B" font-family="ui-monospace, SFMono-Regular, monospace" font-size="14" font-weight="700">#ORD-20261012-0004</text>
+  <text x="744" y="198" fill="#71717A" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12">Dine In · Table T1 · 00:04</text>
+  <rect x="744" y="218" width="280" height="36" rx="8" fill="#F4F4F5"/>
+          <text x="756" y="241" fill="#18181B" font-family="ui-sans-serif, system-ui, sans-serif" font-size="14">1× Vanilla Bean Latte</text>
+  <text x="744" y="326" fill="#3C241B" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12" font-weight="600">Mark as Delivered</text>
+  <circle cx="1086" cy="108" r="5" fill="#7C3AED"/>
+  <text x="1100" y="113" fill="#18181B" font-family="ui-sans-serif, system-ui, sans-serif" font-size="15" font-weight="600">Delivered</text>
+  <text x="1356" y="113" fill="#71717A" font-family="ui-monospace, SFMono-Regular, monospace" font-size="14">1</text>
+  
+  <rect x="1076" y="140" width="312" height="200" rx="12" fill="#FFFFFF" stroke="#E4E4E7"/>
+  <text x="1092" y="172" fill="#18181B" font-family="ui-monospace, SFMono-Regular, monospace" font-size="14" font-weight="700">#ORD-20261012-0001</text>
+  <text x="1092" y="198" fill="#71717A" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12">Dine In · Table T2 · 00:25</text>
+  <rect x="1092" y="218" width="280" height="36" rx="8" fill="#F4F4F5"/>
+          <text x="1104" y="241" fill="#18181B" font-family="ui-sans-serif, system-ui, sans-serif" font-size="14">2× Nitro Cold Brew</text><rect x="1092" y="262" width="280" height="36" rx="8" fill="#F4F4F5"/>
+          <text x="1104" y="285" fill="#18181B" font-family="ui-sans-serif, system-ui, sans-serif" font-size="14">1× Avocado Toast</text>
+  <text x="1092" y="326" fill="#3C241B" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12" font-weight="600">Mark as —</text>
+</svg>

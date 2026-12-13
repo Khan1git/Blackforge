@@ -21,7 +21,7 @@ export const projectImages = {
   howardBeachNews: "/projects/howard-beach-news/cover.svg",
   spainCitizenship2027: "/projects/spain-citizenship-2027/home.jpg",
   beltiAi: "/projects/belti-ai/cover.svg",
-  floCafe: "/projects/flo-cafe/cover.svg",
+  zamaCafe: "/projects/zama-cafe/cover.svg",
 };
 
 export const spainCitizenshipGallery = [
@@ -32,31 +32,27 @@ export const spainCitizenshipGallery = [
   "/projects/spain-citizenship-2027/settings.png",
 ] as const;
 
-/** UI frames traced from Belti-Ai Plan HTML + live React (tokens, rail, chat). */
+/** UI frames from Belti-Ai Plan HTML + live React (ArrivalsTable, NewArrival, ConfirmCard). */
 export const beltiAiGallery = [
   "/projects/belti-ai/cover.svg",
+  "/projects/belti-ai/new-arrival.svg",
+  "/projects/belti-ai/arrivals.svg",
   "/projects/belti-ai/ai-chat-demo.svg",
   "/projects/belti-ai/ai-integration-demo.svg",
 ] as const;
 
 export const beltiAiStoryReels = [
   {
-    title: "Chat → Approve → Done",
+    title: "Chat → Approve → Arrivals",
     caption:
-      "Ask Claude to create a Lahore arrival (20 bilties · karya 300 · 4pm). AI shows the JSON with Reject / Approve. After Approve: Record saved.",
+      "Ask Claude to create a Lahore arrival. ConfirmCard shows create_arrival Details, you Approve, the chat closes, and A-0249 appears on Arrivals.",
     src: "/projects/belti-ai/ai-chat-demo.svg",
-  },
-  {
-    title: "How AI is wired",
-    caption:
-      "Mapped from the app: AiChatWindow → Claude agent → tools (arrivals, memos, dispatches, bookings) → decide() → local SQLite.",
-    src: "/projects/belti-ai/ai-integration-demo.svg",
   },
 ] as const;
 
-export const floCafeGallery = [
-  "/projects/flo-cafe/cover.svg",
-  "/projects/flo-cafe/kds.svg",
+export const zamaCafeGallery = [
+  "/projects/zama-cafe/cover.svg",
+  "/projects/zama-cafe/kds.svg",
 ] as const;
 
 export const menuMateGallery = [

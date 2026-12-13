@@ -1,11 +1,22 @@
 "use client";
 
 import Link from "next/link";
-import { motion, useReducedMotion } from "motion/react";
+import {
+  motion,
+  useMotionTemplate,
+  useMotionValue,
+  useReducedMotion,
+  useSpring,
+  AnimatePresence,
+} from "motion/react";
+import { useEffect, useState, type PointerEvent } from "react";
+import { HitlFlow } from "@/components/home/HitlFlow";
 import { ArrowIcon, ButtonLink } from "@/components/ui/Button";
 import { site } from "@/data/site";
 
 const ease = [0.22, 1, 0.36, 1] as const;
+
+const verbs = ["Build", "Secure", "Automate", "Ship"];
 
 const pillars = [
   {
@@ -28,99 +39,250 @@ const pillars = [
   },
 ];
 
+function SignalField({ reduceMotion }: { reduceMotion: boolean | null }) {
+  return (
+    <svg
+      aria-hidden
+      className="pointer-events-none absolute inset-0 h-full w-full opacity-[0.55]"
+      viewBox="0 0 1200 700"
+      preserveAspectRatio="xMidYMid slice"
+    >
+      <defs>
+        <linearGradient id="bf-signal" x1="0" y1="0" x2="1" y2="1">
+          <stop offset="0%" stopColor="var(--accent)" stopOpacity="0.55" />
+          <stop offset="55%" stopColor="var(--accent)" stopOpacity="0.12" />
+          <stop offset="100%" stopColor="var(--foreground)" stopOpacity="0.05" />
+        </linearGradient>
+      </defs>
+
+      {/* Orbit rings */}
+      <g fill="none" stroke="url(#bf-signal)" strokeWidth="1.2">
+        <ellipse cx="920" cy="320" rx="220" ry="220" opacity="0.55">
+          {!reduceMotion ? (
+            <animateTransform
+              attributeName="transform"
+              type="rotate"
+              from="0 920 320"
+              to="360 920 320"
+              dur="48s"
+              repeatCount="indefinite"
+            />
+          ) : null}
+        </ellipse>
+        <ellipse cx="920" cy="320" rx="160" ry="160" opacity="0.4">
+          {!reduceMotion ? (
+            <animateTransform
+              attributeName="transform"
+              type="rotate"
+              from="360 920 320"
+              to="0 920 320"
+              dur="32s"
+              repeatCount="indefinite"
+            />
+          ) : null}
+        </ellipse>
+        <ellipse cx="920" cy="320" rx="100" ry="100" opacity="0.7" />
+      </g>
+
+      {/* Node constellation */}
+      <g stroke="var(--accent)" strokeWidth="1" fill="var(--accent)">
+        <path
+          d="M180 140 L340 210 L290 360 L470 300 L620 180 L780 240"
+          fill="none"
+          opacity="0.35"
+          strokeDasharray="6 10"
+        >
+          {!reduceMotion ? (
+            <animate
+              attributeName="stroke-dashoffset"
+              values="0;64"
+              dur="6s"
+              repeatCount="indefinite"
+            />
+          ) : null}
+        </path>
+        {[
+          [180, 140],
+          [340, 210],
+          [290, 360],
+          [470, 300],
+          [620, 180],
+          [780, 240],
+          [920, 320],
+        ].map(([x, y], i) => (
+          <circle key={`${x}-${y}`} cx={x} cy={y} r={i === 6 ? 5 : 3.2} opacity="0.85">
+            {!reduceMotion ? (
+              <animate
+                attributeName="r"
+                values={i === 6 ? "5;7;5" : "2.6;4;2.6"}
+                dur={`${2.4 + i * 0.25}s`}
+                repeatCount="indefinite"
+              />
+            ) : null}
+          </circle>
+        ))}
+      </g>
+
+      {/* Scan sweep */}
+      {!reduceMotion ? (
+        <rect x="0" y="0" width="1200" height="2" fill="var(--accent)" opacity="0.35">
+          <animate attributeName="y" values="40;640;40" dur="9s" repeatCount="indefinite" />
+          <animate attributeName="opacity" values="0;0.4;0" dur="9s" repeatCount="indefinite" />
+        </rect>
+      ) : null}
+    </svg>
+  );
+}
+
 export function Hero() {
   const reduceMotion = useReducedMotion();
+  const [verbIndex, setVerbIndex] = useState(0);
+  const rawX = useMotionValue(0.5);
+  const rawY = useMotionValue(0.5);
+  const x = useSpring(rawX, { stiffness: 80, damping: 20 });
+  const y = useSpring(rawY, { stiffness: 80, damping: 20 });
+  const spotlight = useMotionTemplate`radial-gradient(520px circle at ${x}% ${y}%, color-mix(in srgb, var(--accent) 18%, transparent), transparent 58%)`;
+
+  useEffect(() => {
+    if (reduceMotion) return;
+    const id = window.setInterval(() => {
+      setVerbIndex((current) => (current + 1) % verbs.length);
+    }, 2200);
+    return () => window.clearInterval(id);
+  }, [reduceMotion]);
+
+  const onPointerMove = (event: PointerEvent<HTMLElement>) => {
+    if (reduceMotion) return;
+    const rect = event.currentTarget.getBoundingClientRect();
+    rawX.set(((event.clientX - rect.left) / rect.width) * 100);
+    rawY.set(((event.clientY - rect.top) / rect.height) * 100);
+  };
 
   return (
-    <section className="relative border-b border-line">
-      <div
+    <section
+      className="relative overflow-hidden border-b border-line"
+      onPointerMove={onPointerMove}
+    >
+      <motion.div
         aria-hidden
-        className="pointer-events-none absolute inset-0 bg-[radial-gradient(ellipse_at_100%_0%,color-mix(in_srgb,var(--accent)_10%,transparent),transparent_48%)]"
+        className="pointer-events-none absolute inset-0"
+        style={{ background: spotlight }}
       />
+      <SignalField reduceMotion={reduceMotion} />
 
-      <div className="shell relative">
-        <div className="flex items-center justify-between gap-4 border-b border-line py-5">
-          <span className="label text-muted">Independent IT & digital practice</span>
-          <span className="label hidden text-muted md:block">Working worldwide</span>
-          <span className="label text-muted">Est. {site.founded}</span>
-        </div>
-
-        <div className="grid gap-12 py-16 md:py-24 lg:grid-cols-12 lg:gap-10 lg:py-28">
-          <div className="lg:col-span-8">
+      <div className="shell relative z-10">
+        <div className="grid items-center gap-10 pb-10 pt-7 md:gap-12 md:pb-14 md:pt-9 lg:grid-cols-12 lg:gap-8">
+          <div className="lg:col-span-7">
             <motion.p
-              className="label text-accent"
-              initial={reduceMotion ? false : { opacity: 0, y: 10 }}
+              className="font-display text-[clamp(1.2rem,2.2vw,1.7rem)] font-semibold tracking-[-0.04em] text-ink"
+              initial={reduceMotion ? false : { opacity: 0, y: 12 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.45, ease }}
             >
-              Selected engagements only
+              {site.name}
             </motion.p>
 
-            <motion.h1
-              className="mt-6 font-display text-[clamp(2.8rem,6.5vw,5.6rem)] font-bold leading-[0.92] tracking-[-0.055em] text-ink"
-              initial={reduceMotion ? false : { opacity: 0, y: 18 }}
-              animate={{ opacity: 1, y: 0 }}
-              transition={{ duration: 0.6, delay: 0.04, ease }}
-            >
-              BlackForge builds systems that hold under pressure.
-            </motion.h1>
+            <div className="mt-4 flex flex-wrap items-end gap-x-3 gap-y-2">
+              <span className="sr-only">
+                Build, Secure, Automate, Ship — systems that stay online
+              </span>
+              <div
+                aria-hidden
+                className="relative h-[1.05em] min-w-[7.5ch] overflow-hidden font-display text-[clamp(3rem,8.5vw,6.6rem)] font-bold leading-none tracking-[-0.06em] text-accent"
+              >
+                <AnimatePresence mode="wait">
+                  <motion.span
+                    key={verbs[verbIndex]}
+                    className="absolute inset-0"
+                    initial={reduceMotion ? false : { y: "110%", opacity: 0 }}
+                    animate={{ y: "0%", opacity: 1 }}
+                    exit={{ y: "-110%", opacity: 0 }}
+                    transition={{ duration: 0.45, ease }}
+                  >
+                    {verbs[verbIndex]}
+                  </motion.span>
+                </AnimatePresence>
+              </div>
+              <motion.h1
+                aria-hidden
+                className="font-display text-[clamp(3rem,8.5vw,6.6rem)] font-bold leading-none tracking-[-0.06em] text-ink"
+                initial={reduceMotion ? false : { opacity: 0, y: 18 }}
+                animate={{ opacity: 1, y: 0 }}
+                transition={{ duration: 0.55, delay: 0.05, ease }}
+              >
+                systems
+              </motion.h1>
+            </div>
 
             <motion.p
-              className="body-lg mt-8 max-w-[40ch] text-muted"
+              className="mt-5 max-w-[36ch] text-[clamp(1.02rem,1.35vw,1.18rem)] leading-relaxed text-muted"
               initial={reduceMotion ? false : { opacity: 0, y: 14 }}
               animate={{ opacity: 1, y: 0 }}
-              transition={{ duration: 0.55, delay: 0.1, ease }}
+              transition={{ duration: 0.5, delay: 0.1, ease }}
             >
-              Web, security, automation, and support from one senior team.
-              No account managers. No delivery theatre. Work that lasts past
-              launch.
+              that stay online. Web products, security, and AI operators can
+              actually run — from one practice.
             </motion.p>
 
             <motion.div
-              className="mt-10 flex flex-wrap gap-3"
-              initial={reduceMotion ? false : { opacity: 0, y: 14 }}
+              className="mt-8 flex flex-wrap gap-3"
+              initial={reduceMotion ? false : { opacity: 0, y: 12 }}
               animate={{ opacity: 1, y: 0 }}
-              transition={{ duration: 0.55, delay: 0.16, ease }}
+              transition={{ duration: 0.45, delay: 0.16, ease }}
             >
               <ButtonLink href="/contact">Start a project</ButtonLink>
               <ButtonLink href="/projects" variant="outline">
                 View selected work
               </ButtonLink>
             </motion.div>
+
+            <motion.div
+              className="mt-8 flex flex-wrap gap-x-5 gap-y-2 border-t border-line pt-5 font-mono text-[11px] uppercase tracking-[0.14em] text-muted"
+              initial={reduceMotion ? false : { opacity: 0 }}
+              animate={{ opacity: 1 }}
+              transition={{ duration: 0.5, delay: 0.28 }}
+            >
+              <span className="inline-flex items-center gap-2">
+                <span className="relative flex h-1.5 w-1.5">
+                  <span className="absolute inset-0 animate-ping rounded-full bg-accent opacity-60" />
+                  <span className="relative h-1.5 w-1.5 rounded-full bg-accent" />
+                </span>
+                Live stack
+              </span>
+              <span>Belti · ZamaCafe · Newsrooms</span>
+              <span>Worldwide</span>
+            </motion.div>
           </div>
 
-          <motion.aside
-            className="flex flex-col justify-between border border-line bg-surface p-6 md:p-8 lg:col-span-4"
-            initial={reduceMotion ? false : { opacity: 0, y: 18 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.6, delay: 0.12, ease }}
+          {/* Supervised AI write flow */}
+          <motion.div
+            className="relative mx-auto w-full max-w-[22rem] lg:col-span-5 lg:mx-0 lg:max-w-[24rem] lg:justify-self-end"
+            initial={reduceMotion ? false : { opacity: 0, x: 28 }}
+            animate={{ opacity: 1, x: 0 }}
+            transition={{ duration: 0.7, delay: 0.12, ease }}
           >
-            <div>
-              <p className="label text-muted">Practice</p>
-              <p className="mt-4 font-display text-3xl font-semibold leading-none tracking-[-0.04em] text-ink">
-                Two seniors.
-                <span className="mt-2 block text-accent">Nine disciplines.</span>
-              </p>
-              <p className="mt-5 text-sm leading-relaxed text-muted">
-                Direct access to the people doing the work. Scoped clearly.
-                Delivered carefully.
-              </p>
+            <div className="relative overflow-hidden rounded-[0.85rem] border border-line">
+              <motion.div
+                aria-hidden
+                className="pointer-events-none absolute -inset-px rounded-[0.85rem] border border-accent/35"
+                animate={
+                  reduceMotion
+                    ? undefined
+                    : { opacity: [0.25, 0.6, 0.25] }
+                }
+                transition={{ duration: 4.5, repeat: Infinity, ease: "easeInOut" }}
+              />
+              <HitlFlow />
             </div>
-            <div className="mt-10 border-t border-line pt-5">
-              <p className="label text-muted">Response</p>
-              <p className="mt-2 text-sm text-ink">
-                Within {site.responseTime}
-              </p>
-              <a
-                href={`mailto:${site.email}`}
-                className="mt-4 inline-block text-sm text-muted transition hover:text-accent"
-              >
-                {site.email}
-              </a>
-            </div>
-          </motion.aside>
+            <p className="mt-3 text-sm leading-relaxed text-muted">
+              The agent drafts the write. You tap Approve. Then it lands in the
+              product.
+            </p>
+          </motion.div>
         </div>
+      </div>
 
+      <div className="shell relative z-10 mt-6 md:mt-10">
         <div className="grid gap-px border border-line bg-line md:grid-cols-3">
           {pillars.map((pillar, index) => (
             <motion.div
@@ -132,7 +294,7 @@ export function Hero() {
             >
               <Link
                 href={pillar.href}
-                className="group flex min-h-[11rem] flex-col justify-between bg-bg p-6 transition-colors hover:bg-surface md:p-7"
+                className="group flex min-h-[9.5rem] flex-col justify-between bg-bg p-5 transition-colors hover:bg-surface md:p-6"
               >
                 <div className="flex items-center justify-between gap-3">
                   <span className="label text-accent">{pillar.index}</span>
@@ -142,7 +304,7 @@ export function Hero() {
                   <h2 className="font-display text-2xl font-semibold tracking-[-0.04em] text-ink md:text-3xl">
                     {pillar.title}
                   </h2>
-                  <p className="mt-3 max-w-[28ch] text-sm leading-relaxed text-muted">
+                  <p className="mt-2 max-w-[28ch] text-sm leading-relaxed text-muted">
                     {pillar.summary}
                   </p>
                 </div>
