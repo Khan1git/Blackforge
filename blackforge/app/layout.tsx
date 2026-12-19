@@ -1,5 +1,6 @@
 import type { Metadata, Viewport } from "next";
 import {
+  Fraunces,
   IBM_Plex_Mono,
   IBM_Plex_Sans,
   Unbounded,
@@ -20,6 +21,13 @@ const ibmPlexSans = IBM_Plex_Sans({
 const unbounded = Unbounded({
   variable: "--font-unbounded",
   subsets: ["latin"],
+  display: "swap",
+});
+
+const fraunces = Fraunces({
+  variable: "--font-fraunces",
+  subsets: ["latin"],
+  style: ["normal", "italic"],
   display: "swap",
 });
 
@@ -103,7 +111,7 @@ export default function RootLayout({
   return (
     <html
       lang="en"
-      className={`${ibmPlexSans.variable} ${unbounded.variable} ${ibmPlexMono.variable} h-full`}
+      className={`${ibmPlexSans.variable} ${unbounded.variable} ${fraunces.variable} ${ibmPlexMono.variable} h-full`}
       data-scroll-behavior="smooth"
       suppressHydrationWarning
     >

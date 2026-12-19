@@ -20,16 +20,16 @@ export function ReviewsSection() {
   const [lead, ...rest] = featuredReviews;
 
   return (
-    <section id="reviews" className="border-b border-line py-16 md:py-20">
+    <section id="reviews" className="relative overflow-hidden border-b border-line py-20 md:py-28">
       <div className="shell">
         <div className="flex flex-wrap items-end justify-between gap-4">
           <div>
             <p className="label text-accent">Reviews</p>
-            <h2 className="mt-3 max-w-[16ch] font-display text-[clamp(1.75rem,3.5vw,2.75rem)] font-semibold leading-[1.05] tracking-[-0.04em] text-ink">
-              Proof you can call.
+            <h2 className="mt-4 max-w-[13ch] font-display text-[clamp(2.5rem,6vw,5.2rem)] font-bold leading-[0.92] tracking-[-0.06em] text-ink">
+              Proof you can <span className="classic-serif font-medium italic tracking-[-0.04em] text-accent">call.</span>
             </h2>
           </div>
-          <ButtonLink href="/reviews" variant="outline" size="sm">
+          <ButtonLink href="/reviews" variant="outline" className="rounded-full bg-bg/60 backdrop-blur">
             Reviews page
           </ButtonLink>
         </div>
@@ -37,14 +37,14 @@ export function ReviewsSection() {
         {lead ? (
           <>
             <motion.div
-              className="mt-10 bg-inverse p-7 text-inverse-foreground md:p-10"
+              className="home-card mt-12 rounded-[2rem] bg-inverse p-7 text-inverse-foreground md:p-12"
               initial={reduceMotion ? false : { opacity: 0, y: 14 }}
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true, margin: "-10% 0px" }}
               transition={{ duration: 0.5, ease }}
             >
               <blockquote>
-                <p className="max-w-[28ch] font-display text-[clamp(1.35rem,2.8vw,2.25rem)] font-semibold leading-[1.15] tracking-[-0.03em]">
+                <p className="max-w-[30ch] classic-serif text-[clamp(1.8rem,4vw,3.4rem)] font-medium italic leading-[1.08] tracking-[-0.035em]">
                   “{lead.quote}”
                 </p>
                 <footer className="mt-8 flex flex-wrap gap-x-4 gap-y-1 font-mono text-[11px] uppercase tracking-[0.14em] text-inverse-foreground/60">
@@ -62,7 +62,7 @@ export function ReviewsSection() {
                 {rest.slice(0, 2).map((review, index) => (
                   <motion.blockquote
                     key={review.id}
-                    className="border border-line bg-surface p-6 md:p-7"
+                    className="home-card rounded-[1.5rem] border border-line bg-surface p-6 md:p-8"
                     initial={reduceMotion ? false : { opacity: 0, y: 12 }}
                     whileInView={{ opacity: 1, y: 0 }}
                     viewport={{ once: true, margin: "-10% 0px" }}
@@ -87,9 +87,9 @@ export function ReviewsSection() {
             ) : null}
           </>
         ) : (
-          <div className="mt-10 grid gap-3 lg:grid-cols-12">
+          <div className="mt-12 grid gap-3 lg:grid-cols-12">
             <motion.div
-              className="flex flex-col justify-between bg-inverse p-7 text-inverse-foreground md:p-9 lg:col-span-7"
+              className="home-card flex flex-col justify-between rounded-[2rem] bg-inverse p-7 text-inverse-foreground md:p-11 lg:col-span-7"
               initial={reduceMotion ? false : { opacity: 0, y: 14 }}
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true, margin: "-10% 0px" }}
@@ -126,7 +126,7 @@ export function ReviewsSection() {
               {referenceLanes.map((lane, index) => (
                 <motion.div
                   key={lane.label}
-                  className="border border-line bg-surface px-5 py-5"
+                  className="home-card rounded-[1.5rem] border border-line bg-surface px-6 py-6"
                   initial={reduceMotion ? false : { opacity: 0, y: 12 }}
                   whileInView={{ opacity: 1, y: 0 }}
                   viewport={{ once: true, margin: "-10% 0px" }}
